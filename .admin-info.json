@@ -1,0 +1,13 @@
+{
+  "admin_url": "/panel-aa48a0db/",
+  "api_token": "95a1709796a4a9a497d7c74386c66e8628f3e098894b9f85d212ba2ff4a5983c",
+  "note": "Bu URL'yi kimseyle paylaşmayın. Admin paneline erişmek için bu gizli URL'yi kullanın.",
+  "default_emails": [
+    ""
+  ],
+  "default_user": "admin",
+  "default_pass": "admin123",
+  "hosting_setup": "api/config.php dosyasında DB_HOST, DB_NAME, DB_USER, DB_PASS değerlerini hosting cPanel'den alınan bilgilerle doldurun. Sonra api/install.php?token=API_TOKEN adresini ziyaret ederek tabloları oluşturun.",
+  "important": "İlk girişten sonra e-posta, kullanıcı adı ve şifrenizi mutlaka değiştirin! Panelden birden fazla yetkili e-posta ekleyebilirsiniz.",
+  "security_note": "Kimlik doğrulama tamamen sunucu tarafında yapılır. API token ve credential hash'leri sadece config.php'de saklanır, istemci tarafında (JS) görünmez."
+}

@@ -1,0 +1,12 @@
+# Site 2 Lokantası — robots.txt
+User-agent: *
+Allow: /
+
+# Admin ve API erisimine izin verme
+Disallow: /api/
+Disallow: /admin/
+Disallow: /panel-*/
+Disallow: /data/
+
+# Sitemap
+Sitemap: https://site-2-lokantasi.com/sitemap.xml

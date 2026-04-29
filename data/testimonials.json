@@ -1,0 +1,19 @@
+{
+  "testimonials": [
+    {
+      "name": "Ayşe Demir",
+      "text": "Site 2 Lokantası'na her geldiğimizde aynı sıcaklıkla karşılanıyoruz. Yemeklerin lezzeti anlatılmaz, özellikle kebapları favorimiz! Kesinlikle tavsiye ederim.",
+      "role": "Sadık Müşteri"
+    },
+    {
+      "name": "Can Yılmaz",
+      "text": "Bu kadar lezzetli ve çeşitli bir menüyü başka hiçbir yerde bulamadım. Şefin özel tarifleri gerçekten olağanüstü. Ankara'daki en iyi lokanta!",
+      "role": "Gurme Deneyimcisi"
+    },
+    {
+      "name": "Elif Kaya",
+      "text": "Özel bir davetimiz için tercih ettik ve hiç pişman olmadık. Servis kalitesi, ortamın nezihliği ve yemeklerin muhteşemliği misafirlerimizi büyüledi. Harika bir iş!",
+      "role": "Etkinlik Ev Sahibi"
+    }
+  ]
+}
