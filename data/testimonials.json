@@ -2,18 +2,18 @@
   "testimonials": [
     {
       "name": "Ayşe Demir",
-      "text": "Site 2 Lokantası'na her geldiğimizde aynı sıcaklıkla karşılanıyoruz. Yemeklerin lezzeti anlatılmaz, özellikle kebapları favorimiz! Kesinlikle tavsiye ederim.",
-      "role": "Sadık Müşteri"
+      "text": "Site 2 Lokantası'nda yediğim Adana kebap tek kelimeyle muhteşemdi! Her lokmasında ayrı bir lezzet fırtınası yaşadım. Kesinlikle tekrar geleceğim.",
+      "role": "Lezzet Avcısı"
     },
     {
-      "name": "Can Yılmaz",
-      "text": "Bu kadar lezzetli ve çeşitli bir menüyü başka hiçbir yerde bulamadım. Şefin özel tarifleri gerçekten olağanüstü. Ankara'daki en iyi lokanta!",
-      "role": "Gurme Deneyimcisi"
+      "name": "Mehmet Can",
+      "text": "Servis kalitesi, mekanın sıcak atmosferi ve tabii ki yemeklerin eşsiz tadı... Her şey dört dörtlüktü. Özel günler için favori mekanımız oldu.",
+      "role": "Aile Yemeği"
     },
     {
-      "name": "Elif Kaya",
-      "text": "Özel bir davetimiz için tercih ettik ve hiç pişman olmadık. Servis kalitesi, ortamın nezihliği ve yemeklerin muhteşemliği misafirlerimizi büyüledi. Harika bir iş!",
-      "role": "Etkinlik Ev Sahibi"
+      "name": "Zeynep Kaya",
+      "text": "Şef Ayşe'nin imza tabağı Fıstıklı Kebap'ı denemelisiniz! Böylesine dengeli ve lezzetli bir kebap daha önce tatmadım. Ankaralılar için gerçek bir cevher.",
+      "role": "Gurme Blogger"
     }
   ]
 }

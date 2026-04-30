@@ -115,6 +115,21 @@ AddDefaultCharset UTF-8
     # Bu kurallar site üretimi sırasında otomatik eklenir
     # Sektöre özel hizmet ve lokasyon slug'ları site_generator.py tarafından yazılır
     # LEADFLOW_SEO_RULES_START
+    # ── SEO Hizmet Sayfaları (otomatik üretildi) ──
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(gurme-yemek-deneyimi|catering-hizmetleri|paket-servis|serpme-kahvalti-brunch|ozel-kutlamalar-toplantilar|vegan-vejetaryen-secenekler|gunluk-menu-ogle-yemegi|slug|name|desc|neighborhoods|landmarks|icon|intro|question|answer|ankara-restoran|ankarada-yemek|en-iyi-restoran-ankara|yemek-siparis-ankara|ankara-kahvalti|kurumsal-yemek|dugun-nisan-yemegi|ankara-gurme|saglikli-yemek-ankara|oglen-yemegi-ankarada|cankaya-yemek|kizilay-yemek|etimesgut-restoran)$ /seo-service.php?svc=$1 [L,QSA]
+
+    # ── 301 Redirect: Eski lokasyon×hizmet URL'leri → birincil hizmet (otomatik üretildi) ──
+    RewriteRule ^(cankaya|kizilay|yenimahalle|kecioren|mamak|etimesgut|golbasi|sincan|altindag|batikent)-(catering-hizmetleri|paket-servis|serpme-kahvalti-brunch|ozel-kutlamalar-toplantilar|vegan-vejetaryen-secenekler|gunluk-menu-ogle-yemegi)$ /$1-gurme-yemek-deneyimi [R=301,L]
+
+    # ── SEO Lokasyon Sayfaları — sadece birincil hizmet (otomatik üretildi) ──
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(cankaya|kizilay|yenimahalle|kecioren|mamak|etimesgut|golbasi|sincan|altindag|batikent)-gurme\-yemek\-deneyimi$ /seo-location.php?loc=$1 [L,QSA]
+
+    # ── Fiyatlar sayfası (PHP) ──
+    RewriteRule ^fiyatlar$ /fiyatlar.php [L]
     # LEADFLOW_SEO_RULES_END
 
 </IfModule>
@@ -165,6 +180,13 @@ AddDefaultCharset UTF-8
         Header set Cache-Control "public, max-age=31536000, immutable"
     </FilesMatch>
 </IfModule>
+
+# .admin-info.json dosyasini koru
+<Files ".admin-info.json">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</Files>
 
 # .admin-info.json dosyasini koru
 <Files ".admin-info.json">

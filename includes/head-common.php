@@ -5,9 +5,52 @@
 <link rel="manifest" href="/manifest.json"/>
 <link rel="stylesheet" href="/css/style.css"/>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Cormorant+Garamond:wght@400&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1B1B1B",
+              "primary-light": "#333333",
+              "primary-container": "#333333",
+              "accent": "#E8A838",
+              "accent-dim": "#D4962F",
+              "dark": "#0A0A0A",
+              "surface": "#FAFAF8",
+              "surface-dim": "#F0F0EC",
+              "surface-container": "#F5F5F0",
+              "surface-container-low": "#F8F8F5",
+              "surface-container-high": "#EDEDEA",
+              "surface-container-highest": "#E5E5E2",
+              "surface-container-lowest": "#FFFFFF",
+              "on-surface": "#0A0A0A",
+              "on-surface-variant": "#666666",
+              "on-primary": "#FFFFFF",
+              "on-primary-fixed": "#0A0A0A",
+              "outline": "#CCCCCC",
+              "outline-variant": "#E0E0E0",
+              "secondary": "#999999",
+              "error": "#DC2626",
+            },
+            fontFamily: {
+              "serif": ["DM Serif Display", "serif"],
+              "headline": ["DM Serif Display", "serif"],
+              "body": ["DM Sans", "sans-serif"],
+              "sans": ["DM Sans", "sans-serif"],
+              "label": ["DM Sans", "sans-serif"],
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<style>
+        body { font-family: 'DM Sans', sans-serif; }
+    .font-serif { font-family: 'DM Serif Display', serif; }
+</style>
 <style>
 :root {
   --lf-primary: #BF360C;

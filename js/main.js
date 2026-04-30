@@ -100,8 +100,10 @@ var nav = document.getElementById('mainNav');
 var topBar = document.getElementById('topBar');
 if (nav && topBar) {
     var hasHero = !!document.getElementById('hero');
+    var _cachedTopBarH = 0;
+    requestAnimationFrame(function(){ _cachedTopBarH = topBar.offsetHeight; });
     function updateNav() {
-        var topBarH = topBar.offsetHeight;
+        var topBarH = _cachedTopBarH || 40;
         if (window.scrollY > topBarH) {
             nav.style.top = '0';
             nav.style.background = 'linear-gradient(135deg, rgba(var(--lf-dark-rgb),0.97), rgba(var(--lf-primary-rgb),0.95))';
@@ -111,7 +113,6 @@ if (nav && topBar) {
             nav.classList.remove('nav-hero');
             nav.classList.add('nav-scrolled');
         } else if (hasHero) {
-            // Sadece hero olan sayfalarda (anasayfa) transparent yap
             nav.style.top = topBarH + 'px';
             nav.style.background = 'transparent';
             nav.style.backdropFilter = 'none';
@@ -120,14 +121,13 @@ if (nav && topBar) {
             nav.classList.remove('nav-scrolled');
             nav.classList.add('nav-hero');
         } else {
-            // Hero olmayan sayfalarda (SEO, blog vb.) topbar altında kal
             nav.style.top = topBarH + 'px';
             nav.classList.remove('nav-hero');
             nav.classList.add('nav-scrolled');
         }
     }
     addScrollHandler(updateNav);
-    window.addEventListener('resize', updateNav, { passive: true });
+    window.addEventListener('resize', function(){ _cachedTopBarH = topBar.offsetHeight; updateNav(); }, { passive: true });
     updateNav();
 }
 
@@ -574,7 +574,7 @@ updateActiveNav();
           + '<button onclick="var el=document.getElementById(\'' + accId + '\');var arr=this.querySelector(\'.acc-arrow\');if(el.style.maxHeight && el.style.maxHeight!==\'0px\'){el.style.maxHeight=\'0px\';el.style.opacity=\'0\';arr.style.transform=\'rotate(0deg)\';}else{el.style.maxHeight=el.scrollHeight+\'px\';el.style.opacity=\'1\';arr.style.transform=\'rotate(180deg)\';}" style="display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;cursor:pointer;padding:0.35rem 0">'
           + '<div style="display:flex;align-items:center;gap:0.5rem">'
           + '<span style="display:inline-block;width:3px;height:14px;border-radius:2px;background:linear-gradient(180deg,var(--lf-primary),var(--lf-primary-light))"></span>'
-          + '<span style="font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--lf-primary);opacity:0.7">Fiyat Detayları</span>'
+          + '<span style="font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--lf-primary)">Fiyat Detayları</span>'
           + '</div>'
           + '<svg class="acc-arrow" style="width:16px;height:16px;color:var(--lf-primary);opacity:0.5;transition:transform 0.3s ease;flex-shrink:0" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>'
           + '</button>'

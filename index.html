@@ -1,12 +1,14 @@
 <?php $rootPath = __DIR__; ?>
+<?php $rootPath = __DIR__; ?>
 <!DOCTYPE html>
-<html class="dark" lang="tr"><head>
+
+<html lang="tr"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Site 2 Lokantası | Geleneksel Lezzetlerin Modern Yorumu</title>
-<meta name="description" content="Site 2 Lokantası, geleneksel Türk mutfağının en seçkin lezzetlerini modern bir sunumla bir araya getiriyor. Eşsiz bir yemek deneyimi için şimdi rezervasyon yapın."/>
-<meta property="og:title" content="Site 2 Lokantası | Geleneksel Lezzetlerin Modern Yorumu"/>
-<meta property="og:description" content="Site 2 Lokantası, geleneksel Türk mutfağının en seçkin lezzetlerini modern bir sunumla bir araya getiriyor. Eşsiz bir yemek deneyimi için şimdi rezervasyon yapın."/>
+<title>Site 2 Lokantası | Türk Mutfağının En İyileri</title>
+<meta name="description" content="Site 2 Lokantası, 4.9 yıldız puanı ile Türk mutfağının en seçkin lezzetlerini sunar. Geleneksel tatları modern yorumlarla keşfedin ve benzersiz bir deneyim yaşayın."/>
+<meta property="og:title" content="Site 2 Lokantası | Türk Mutfağının En İyileri"/>
+<meta property="og:description" content="Site 2 Lokantası, 4.9 yıldız puanı ile Türk mutfağının en seçkin lezzetlerini sunar. Geleneksel tatları modern yorumlarla keşfedin ve benzersiz bir deneyim yaşayın."/>
 <meta property="og:type" content="website"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="geo.placename" content="Ankara"/>
@@ -23,56 +25,50 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
 <link rel="manifest" href="/manifest.json"/>
 <link rel="apple-touch-icon" href="/favicon.svg"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Cormorant+Garamond:wght@400&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "primary": "#b58c67",
-            "primary-container": "#9a7555",
-            "primary-fixed": "#d4b896",
-            "primary-fixed-dim": "#c4a47e",
-            "on-primary": "#042627",
-            "on-primary-container": "#f5f0eb",
-            "surface": "#042627",
-            "surface-dim": "#021a1b",
-            "surface-bright": "#0e3a3b",
-            "surface-container-low": "#063233",
-            "surface-container": "#083839",
-            "surface-container-high": "#0e3a3b",
-            "surface-container-highest": "#1b4a4b",
-            "surface-variant": "#0a3233",
-            "on-surface": "#f5f0eb",
-            "on-surface-variant": "#a09890",
-            "on-background": "#f5f0eb",
-            "background": "#042627",
-            "secondary": "#8a8580",
-            "secondary-fixed": "#8a8580",
-            "secondary-container": "#1b3a3a",
-            "on-secondary": "#1a1815",
-            "outline": "#5a6565",
-            "outline-variant": "#2a3f40",
-            "inverse-surface": "#f5f0eb",
-            "inverse-primary": "#7a6545",
-            "button-bg": "#32373c"
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1B1B1B",
+              "primary-light": "#333333",
+              "primary-container": "#333333",
+              "accent": "#E8A838",
+              "accent-dim": "#D4962F",
+              "dark": "#0A0A0A",
+              "surface": "#FAFAF8",
+              "surface-dim": "#F0F0EC",
+              "surface-container": "#F5F5F0",
+              "surface-container-low": "#F8F8F5",
+              "surface-container-high": "#EDEDEA",
+              "surface-container-highest": "#E5E5E2",
+              "surface-container-lowest": "#FFFFFF",
+              "on-surface": "#0A0A0A",
+              "on-surface-variant": "#666666",
+              "on-primary": "#FFFFFF",
+              "on-primary-fixed": "#0A0A0A",
+              "outline": "#CCCCCC",
+              "outline-variant": "#E0E0E0",
+              "secondary": "#999999",
+              "error": "#DC2626",
+            },
+            fontFamily: {
+              "serif": ["DM Serif Display", "serif"],
+              "headline": ["DM Serif Display", "serif"],
+              "body": ["DM Sans", "sans-serif"],
+              "sans": ["DM Sans", "sans-serif"],
+              "label": ["DM Sans", "sans-serif"],
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
           },
-          fontFamily: {
-            "headline": ["Jost"],
-            "body": ["Jost"],
-            "label": ["Jost"],
-            "script": ["Cormorant Garamond"]
-          },
-          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1rem", "full": "9999px"},
         },
-      },
-    }
-</script>
+      }
+    </script>
 <style>
-:root {
+        :root {
   --lf-primary: #BF360C;
   --lf-primary-rgb: 191, 54, 12;
   --lf-primary-light: #D84315;
@@ -92,177 +88,115 @@
   --lf-text-light: #666666;
   --lf-bg-section: #f5f5f7;
 }
-    html { scroll-behavior: smooth; }
-    body { font-weight: 300; letter-spacing: 0.01em; overflow-x: hidden; }
-    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        body { font-family: 'DM Sans', sans-serif; }
+        .font-serif { font-family: 'DM Serif Display', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
 
-    /* ── Glass Navbar ── */
-    .glass-nav { background: rgba(4,38,39,0.2); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.06); transition: all 0.5s cubic-bezier(0.4,0,0.2,1); }
-    .glass-nav.scrolled { background: rgba(4,38,39,0.95); border-bottom-color: rgba(255,255,255,0.04); }
+        /* Animation System */
+        .reveal, .reveal-left, .reveal-right, .reveal-scale {
+            will-change: transform, opacity;
+            backface-visibility: hidden;
+        }
+        .reveal { opacity: 0; transform: translate3d(0, 50px, 0); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
+        .reveal-left { opacity: 0; transform: translate3d(-60px, 0, 0); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
+        .reveal-right { opacity: 0; transform: translate3d(60px, 0, 0); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
+        .reveal-scale { opacity: 0; transform: scale3d(0.88, 0.88, 1); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
+        .reveal.visible, .reveal-left.visible, .reveal-right.visible, .reveal-scale.visible {
+            opacity: 1; transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+        }
+        .stagger-1 { transition-delay: 0.1s; }
+        .stagger-2 { transition-delay: 0.2s; }
+        .stagger-3 { transition-delay: 0.3s; }
+        .stagger-4 { transition-delay: 0.4s; }
+        .stagger-5 { transition-delay: 0.5s; }
+        .stagger-6 { transition-delay: 0.6s; }
 
-    /* ── Typography ── */
-    .text-script { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; }
-    .text-gradient { background: linear-gradient(135deg, #b58c67, #d4b896); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        /* Hero Slider */
+        @keyframes kenBurns {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.08); }
+        }
+        .hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease-in-out; }
+        .hero-slide.active { opacity: 1; }
+        .hero-slide .slide-bg { position: absolute; inset: 0; background-size: cover; background-position: center; animation: kenBurns 18s ease-in-out infinite alternate; }
+        .hero-bullet { width: 10px; height: 10px; transform: rotate(45deg); border: 1.5px solid rgba(232,168,56,0.3); background: transparent; cursor: pointer; transition: all 0.4s ease; }
+        .hero-bullet.active { background: #E8A838; border-color: #E8A838; box-shadow: 0 0 12px rgba(232,168,56,0.5); }
+        .hero-arrow-left, .hero-arrow-right { position: absolute; top: 50%; z-index: 20; background: rgba(255,255,255,0.1); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.1); color: #fff; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s; }
+        .hero-arrow-left { left: 1.5rem; transform: translateY(-50%); }
+        .hero-arrow-right { right: 1.5rem; transform: translateY(-50%); }
+        .hero-arrow-left:hover, .hero-arrow-right:hover { background: rgba(232,168,56,0.2); border-color: rgba(232,168,56,0.3); }
 
-    /* ── Buttons ── */
-    .btn-primary { background: #32373c; color: #fff; border-radius: 9999px; padding: 1rem 2.5rem; font-weight: 400; letter-spacing: 0.05em; transition: all 0.4s ease; }
-    .btn-primary:hover { background: #b58c67; color: #042627; transform: translateY(-2px); box-shadow: 0 12px 40px rgba(181,140,103,0.15); }
-    .btn-outline { border: 1px solid rgba(181,140,103,0.4); color: #b58c67; border-radius: 9999px; padding: 1rem 2.5rem; font-weight: 400; letter-spacing: 0.05em; transition: all 0.4s ease; }
-    .btn-outline:hover { background: #b58c67; color: #042627; border-color: #b58c67; transform: translateY(-2px); }
+        /* Marquee */
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .marquee-track { display: flex; animation: marquee 35s linear infinite; width: max-content; }
+        .marquee-track:hover { animation-play-state: paused; }
 
-    /* ── Reveal Animations ── */
-    .reveal, .reveal-left, .reveal-right, .reveal-scale {
-        will-change: transform, opacity;
-        backface-visibility: hidden;
-    }
-    .reveal { opacity: 0; transform: translate3d(0, 50px, 0); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
-    .reveal-left { opacity: 0; transform: translate3d(-60px, 0, 0); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
-    .reveal-right { opacity: 0; transform: translate3d(60px, 0, 0); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
-    .reveal-scale { opacity: 0; transform: scale3d(0.88, 0.88, 1); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
-    .reveal.visible, .reveal-left.visible, .reveal-right.visible, .reveal-scale.visible {
-        opacity: 1; transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
-    }
-    .stagger-1 { transition-delay: 0.1s; }
-    .stagger-2 { transition-delay: 0.2s; }
-    .stagger-3 { transition-delay: 0.3s; }
-    .stagger-4 { transition-delay: 0.4s; }
-    .stagger-5 { transition-delay: 0.5s; }
+        /* Nav scrolled */
+        .nav-scrolled { background: rgba(255, 255, 255, 0.95) !important; backdrop-filter: blur(20px) !important; -webkit-backdrop-filter: blur(20px) !important; border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important; box-shadow: 0 1px 20px rgba(0, 0, 0, 0.04) !important; }
+        .nav-scrolled .nav-link { color: #0A0A0A !important; }
+        .nav-scrolled .nav-link:hover, .nav-scrolled .nav-link.active { color: #1B1B1B !important; }
 
-    /* ── Hero Slider ── */
-    .hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s cubic-bezier(0.4,0,0.2,1); display: flex; align-items: center; justify-content: center; }
-    .hero-slide.active { opacity: 1; }
-    .hero-slide-bg { position: absolute; inset: 0; background-size: cover; background-position: center; transform: scale(1.08); transition: transform 10s cubic-bezier(0.25,0.46,0.45,0.94); }
-    .hero-slide.active .hero-slide-bg { transform: scale(1); }
-    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(4,38,39,0.3) 0%, rgba(4,38,39,0.15) 40%, rgba(4,38,39,0.6) 80%, #042627 100%); }
-    .hero-content { position: relative; z-index: 10; text-align: center; max-width: 900px; padding: 120px 2rem 0; }
-    .hero-fade-up { opacity: 0; transform: translateY(35px); }
-    .hero-slide.active .hero-fade-up { animation: heroUp 1.2s cubic-bezier(0.25,0.46,0.45,0.94) forwards; }
-    .hero-slide.active .hero-delay-1 { animation-delay: 0.2s; }
-    .hero-slide.active .hero-delay-2 { animation-delay: 0.5s; }
-    .hero-slide.active .hero-delay-3 { animation-delay: 0.8s; }
-    @keyframes heroUp { to { opacity: 1; transform: translateY(0); } }
+        /* Nav link active */
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link.active { color: #E8A838 !important; font-weight: 600; }
+        .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 50%; width: 0; height: 2px; background: #E8A838; transition: all 0.3s ease; transform: translateX(-50%); }
+        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+        .nav-scrolled .nav-link.active { color: #D4962F !important; }
+        .nav-scrolled .nav-link::after { background: #D4962F; }
+        #mobileMenu .nav-link.active { color: #E8A838 !important; }
 
-    /* Slider arrows */
-    .slider-arrow { width: 54px; height: 54px; border-radius: 50%; border: 1px solid rgba(181,140,103,0.5); background: rgba(4,38,39,0.3); backdrop-filter: blur(8px); color: #b58c67; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.4s ease; }
-    .slider-arrow:hover { background: #b58c67; color: #042627; border-color: #b58c67; transform: scale(1.1); }
-    /* Slider bullets */
-    .slider-bullet { width: 10px; height: 10px; border: 1px solid rgba(181,140,103,0.6); background: transparent; cursor: pointer; transition: all 0.4s ease; border-radius: 50%; }
-    .slider-bullet.active { background: #b58c67; transform: rotate(45deg); border-radius: 0; border-color: #b58c67; }
-    .slider-bullet:hover { border-color: #b58c67; }
+        /* Menu tabs */
+        .menu-tab { cursor: pointer; padding: 0.75rem 1.75rem; color: #999; border-bottom: 2px solid transparent; transition: all 0.3s; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.15em; font-weight: 500; }
+        .menu-tab:hover { color: #1B1B1B; }
+        .menu-tab.active { color: #1B1B1B; border-bottom-color: #E8A838; }
+        .menu-category { display: none; }
+        .menu-category.active { display: block; }
 
-    /* Hero Bullets */
-    .hero-bullet { width: 10px; height: 10px; border: 1px solid rgba(181,140,103,0.6); background: transparent; cursor: pointer; transition: all 0.4s ease; border-radius: 50%; }
-    .hero-bullet.active { background: #b58c67; transform: rotate(45deg); border-radius: 0; border-color: #b58c67; }
-    .hero-bullet:hover { border-color: #b58c67; }
+        /* Gallery tabs */
+        .gallery-tab { cursor: pointer; padding: 0.5rem 1.25rem; color: #999; border: 1px solid transparent; transition: all 0.3s; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.15em; font-weight: 500; }
+        .gallery-tab:hover { color: #1B1B1B; }
+        .gallery-tab.active { color: #1B1B1B; border-color: #E8A838; background: rgba(232,168,56,0.05); }
+        .gallery-grid { display: none; }
+        .gallery-grid.active { display: grid; }
 
-    /* Hero Arrow Left/Right */
-    .hero-arrow-left, .hero-arrow-right { position: absolute; top: 50%; transform: translateY(-50%); z-index: 20; width: 54px; height: 54px; border-radius: 50%; border: 1px solid rgba(181,140,103,0.5); background: rgba(4,38,39,0.3); backdrop-filter: blur(8px); color: #b58c67; display: none; align-items: center; justify-content: center; cursor: pointer; transition: all 0.4s ease; }
-    @media (min-width: 768px) { .hero-arrow-left, .hero-arrow-right { display: flex; } }
-    .hero-arrow-left:hover, .hero-arrow-right:hover { background: #b58c67; color: #042627; border-color: #b58c67; transform: translateY(-50%) scale(1.1); }
-    .hero-arrow-left { left: 1rem; }
-    .hero-arrow-right { right: 1rem; }
-    @media (min-width: 640px) { .hero-arrow-left { left: 2rem; } .hero-arrow-right { right: 2rem; } }
+        /* Badge styles */
+        .badge-chef { background: #1B1B1B; color: #fff; }
+        .badge-popular { background: #E8A838; color: #0A0A0A; }
+        .badge-new { background: #333; color: #fff; }
+        .badge-spicy { background: #DC2626; color: #fff; }
 
-    /* ── Scrollbar ── */
-    ::-webkit-scrollbar { width: 5px; }
-    ::-webkit-scrollbar-track { background: #042627; }
-    ::-webkit-scrollbar-thumb { background: #b58c67; border-radius: 10px; }
+        /* Set menu card */
+        .set-menu-card { background: #fff; border: 1px solid #E0E0E0; }
+        .set-menu-card:hover { border-color: #E8A838; box-shadow: 0 10px 40px rgba(232,168,56,0.08); transform: translateY(-4px); }
 
-    /* ── Scroll top ── */
-    #scrollTopBtn { opacity: 0; pointer-events: none; transition: all 0.5s ease; }
-    #scrollTopBtn.visible { opacity: 1; pointer-events: auto; }
+        /* WhatsApp bounce */
+        @keyframes waBounce { 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-6px); } }
+        .wa-bounce { animation: waBounce 2s ease-in-out infinite; }
+        .wa-bounce:hover { animation: none; }
 
-    /* ── Nav active ── */
-    .nav-link { position: relative; }
-    .nav-link.active { color: #b58c67 !important; }
-    .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 50%; width: 0; height: 1px; background: #b58c67; transition: all 0.3s ease; transform: translateX(-50%); }
-    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+        /* Button shimmer */
+        .btn-shimmer { background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light, var(--color-primary))); position: relative; overflow: hidden; }
+        .btn-shimmer::after { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent); animation: shimmer 3s infinite; }
+        @keyframes shimmer { 0% { left: -100%; } 100% { left: 100%; } }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* ── Menu tab system ── */
-    .menu-tab { position: relative; cursor: pointer; padding: 0.75rem 1.75rem; color: #a09890; transition: all 0.3s ease; border-bottom: 1px solid transparent; white-space: nowrap; font-weight: 300; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem; }
-    .menu-tab:hover { color: #b58c67; }
-    .menu-tab.active { color: #b58c67; border-bottom-color: #b58c67; }
-    .menu-category { display: none; animation: fadeSlideIn 0.6s cubic-bezier(0.25,0.46,0.45,0.94); }
-    .menu-category.active { display: block; }
-    @keyframes fadeSlideIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        /* Mobile Menu */
+        #mobileMenu { max-height: 0; opacity: 0; overflow: hidden; transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.3s ease; padding-top: 0; padding-bottom: 0; }
+        #mobileMenu.open { max-height: calc(100vh - 120px); opacity: 1; padding-top: 0.5rem; padding-bottom: 1.5rem; overflow-y: auto; }
 
-    /* ── Badge styles ── */
-    .badge-chef { background: linear-gradient(135deg, #9a7555, #b58c67); color: #042627; }
-    .badge-popular { background: #b58c67; color: #042627; }
-    .badge-new { background: #4a7a6a; color: #fff; }
-    .badge-spicy { background: #c47d5a; color: #fff; }
+        /* Scroll to top */
+        #scrollTopBtn { opacity: 0; pointer-events: none; transition: opacity 0.5s ease-out, transform 0.5s ease-out; }
+        #scrollTopBtn.visible { opacity: 1; pointer-events: auto; }
+        #scrollTopBtn:hover { transform: scale(1.05); }
 
-    /* ── Gallery tabs ── */
-    .gallery-tab { cursor: pointer; padding: 0.5rem 1.5rem; color: #a09890; transition: all 0.3s ease; border: 1px solid transparent; border-radius: 9999px; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 300; }
-    .gallery-tab:hover { color: #b58c67; border-color: rgba(181,140,103,0.3); }
-    .gallery-tab.active { color: #042627; background: #b58c67; border-color: transparent; }
-    .gallery-grid { display: none; animation: fadeSlideIn 0.6s ease; }
-    .gallery-grid.active { display: grid; }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #FAFAF8; }
+        ::-webkit-scrollbar-thumb { background: #E8A838; border-radius: 10px; }
 
-    /* ── Gallery hover ── */
-    .gallery-item { position: relative; overflow: hidden; border-radius: 0.25rem; }
-    .gallery-item img, .gallery-item .gallery-placeholder { transition: transform 1s cubic-bezier(0.25,0.46,0.45,0.94), filter 0.8s ease; }
-    .gallery-item:hover img, .gallery-item:hover .gallery-placeholder { transform: scale(1.08); }
-    .gallery-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(4,38,39,0.9), transparent 60%); opacity: 0; transition: opacity 0.5s ease; display: flex; align-items: flex-end; padding: 1.5rem; }
-    .gallery-item:hover .gallery-overlay { opacity: 1; }
-
-    /* ── Section decorations ── */
-    .section-divider { width: 50px; height: 1px; background: #b58c67; margin: 0 auto; }
-    .section-script { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; color: #b58c67; font-size: 2rem; }
-    .section-padding { padding-top: 7rem; padding-bottom: 7rem; }
-    @media (max-width: 768px) { .section-padding { padding-top: 4rem; padding-bottom: 4rem; } }
-
-    /* ── Set menu card ── */
-    .set-menu-card { background: #083839; border: 1px solid rgba(181,140,103,0.1); transition: all 0.5s ease; }
-    .set-menu-card:hover { border-color: rgba(181,140,103,0.4); transform: translateY(-6px); box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
-
-    /* ── Platform badges ── */
-    .platform-badge { transition: all 0.3s ease; opacity: 0.6; }
-    .platform-badge:hover { opacity: 1; transform: scale(1.05); }
-
-    /* ── Hero parallax fade ── */
-    .hero-fade { background: linear-gradient(to bottom, transparent 0%, rgba(4,38,39,0.3) 40%, rgba(4,38,39,0.8) 80%, #042627 100%); }
-
-    /* ── Marquee (continuous scroll) ── */
-    .marquee-track { display: flex; gap: 1.5rem; animation: marqueeScroll 40s linear infinite; width: max-content; }
-    .marquee-track:hover { animation-play-state: paused; }
-    @keyframes marqueeScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-    .marquee-item { flex-shrink: 0; width: 320px; height: 220px; overflow: hidden; border-radius: 0.5rem; position: relative; }
-    .marquee-item .gallery-placeholder { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; transition: transform 0.6s ease; }
-    .marquee-item:hover .gallery-placeholder { transform: scale(1.08); }
-    .marquee-item::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(4,38,39,0.6), transparent 50%); opacity: 0; transition: opacity 0.4s ease; }
-    .marquee-item:hover::after { opacity: 1; }
-
-    /* ── Pulse glow for scroll indicator ── */
-    @keyframes pulseGlow { 0%, 100% { opacity: 0.3; box-shadow: 0 0 0 0 rgba(181,140,103,0); } 50% { opacity: 1; box-shadow: 0 0 20px rgba(181,140,103,0.3); } }
-
-    /* ── Parallax image section ── */
-    .parallax-section { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-    .parallax-bg { position: absolute; inset: -10% 0; background-size: cover; background-position: center; background-attachment: scroll; }
-
-    /* ── Accessibility ── */
-    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
-
-    /* ── Nav Scrolled ── */
-    .nav-scrolled { background: rgba(255, 245, 245, 0.88) !important; backdrop-filter: blur(20px) !important; -webkit-backdrop-filter: blur(20px) !important; border-bottom: 1px solid rgba(183, 28, 28, 0.1) !important; box-shadow: 0 1px 20px rgba(183, 28, 28, 0.06) !important; }
-    .nav-scrolled .nav-link { color: #1b1c1a !important; }
-    .nav-scrolled .nav-link:hover, .nav-scrolled .nav-link.active { color: #B71C1C !important; }
-
-    /* ── Shimmer Button ── */
-    .btn-shimmer { background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light, var(--color-primary))); position: relative; overflow: hidden; }
-    .btn-shimmer::after { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent); animation: shimmer 3s infinite; }
-    @keyframes shimmer { 0% { left: -100%; } 100% { left: 100%; } }
-    @keyframes slideIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-
-    /* WhatsApp bounce */
-    @keyframes waBounce { 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-6px); } }
-    .wa-bounce { animation: waBounce 2s ease-in-out infinite; }
-    .wa-bounce:hover { animation: none; }
-
-    /* Mobile Menu */
-    #mobileMenu { max-height: 0; opacity: 0; overflow: hidden; transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.3s ease; padding-top: 0; padding-bottom: 0; }
-    #mobileMenu.open { max-height: calc(100vh - 120px); opacity: 1; padding-top: 0.5rem; padding-bottom: 1.5rem; overflow-y: auto; }
-</style>
+        /* Accessibility */
+        .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+    </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -271,7 +205,7 @@
       "@type": "LocalBusiness",
       "@id": "https://site-2-lokantasi.com/#business",
       "name": "Site 2 Lokantası",
-      "description": "Site 2 Lokantası, geleneksel Türk mutfağının en seçkin lezzetlerini modern bir sunumla bir araya getiriyor. Eşsiz bir yemek deneyimi için şimdi rezervasyon yapın.",
+      "description": "Site 2 Lokantası, 4.9 yıldız puanı ile Türk mutfağının en seçkin lezzetlerini sunar. Geleneksel tatları modern yorumlarla keşfedin ve benzersiz bir deneyim yaşayın.",
       "url": "https://site-2-lokantasi.com",
       "telephone": "",
       "address": {
@@ -307,7 +241,7 @@
       "@type": "WebPage",
       "@id": "https://site-2-lokantasi.com/#webpage",
       "url": "https://site-2-lokantasi.com",
-      "name": "Site 2 Lokantası | Geleneksel Lezzetlerin Modern Yorumu",
+      "name": "Site 2 Lokantası | Türk Mutfağının En İyileri",
       "isPartOf": {"@id": "https://site-2-lokantasi.com/#website"},
       "about": {"@id": "https://site-2-lokantasi.com/#business"},
       "inLanguage": "tr-TR"
@@ -322,254 +256,247 @@
 }
 </script>
 </head>
-<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
-<a href="#ana-icerik" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:bg-white focus:text-primary focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg">Ana içeriğe geç</a>
+<body class="bg-surface text-on-surface selection:bg-accent/30 scroll-smooth">
+<a href="#ana-icerik" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:bg-white focus:text-primary focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg">Ana iceriye gec</a>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- TOP BAR                                                 -->
-<!-- ═══════════════════════════════════════════════════════ -->
+<!-- Top Info Bar -->
 <?php $pageType = 'home'; include $rootPath . '/includes/navbar.php'; ?>
-<section class="relative w-full h-screen min-h-[600px] overflow-hidden" id="hero">
-    <!-- Slide 1 -->
-    <div class="hero-slide active" data-slide="0">
-        <div class="hero-slide-bg" style="background: linear-gradient(135deg, #031c1d 0%, #0a3233 50%, #042627 100%);"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <span class="hero-fade-up hero-delay-1 text-script text-3xl sm:text-4xl text-primary block mb-5">Geleneksel Lezzetlerin Modern Yorumu</span>
-            <h1 class="hero-fade-up hero-delay-2 font-headline text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-light leading-[1] tracking-[0.15em] text-on-surface uppercase mb-10">
-                Damaklarda Unutulmaz <br/> <span class="text-primary">Bir Şölen</span>
-            </h1>
-            <div class="hero-fade-up hero-delay-3 flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
-                <a class="btn-primary text-sm uppercase tracking-[0.15em]" href="#menu">Menüyü İncele</a>
-                <a class="btn-outline text-sm uppercase tracking-[0.15em]" href="#reservation">Rezervasyon Yap</a>
-            </div>
-        </div>
-    </div>
-    <!-- Slide 2 -->
-    <div class="hero-slide" data-slide="1">
-        <div class="hero-slide-bg" style="background: linear-gradient(135deg, #021a1b 0%, #083839 50%, #042627 100%);"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <span class="hero-fade-up hero-delay-1 text-script text-3xl sm:text-4xl text-primary block mb-5">Site 2 Lokantası'nda eşsiz lezzetler ve sıcak bir atmosfer sizleri bekliyor. Geleneksel tatları modern dokunuşlarla yeniden keşfedin.</span>
-            <h1 class="hero-fade-up hero-delay-2 font-headline text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-light leading-[1] tracking-[0.15em] text-on-surface uppercase mb-10">
-                Geleneksel Tarif <br/> <span class="text-primary">Modern Sunum</span>
-            </h1>
-            <div class="hero-fade-up hero-delay-3 flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
-                <a class="btn-primary text-sm uppercase tracking-[0.15em]" href="#chef">Hikayemiz</a>
-            </div>
-        </div>
-    </div>
-    <!-- Slide 3 -->
-    <div class="hero-slide" data-slide="2">
-        <div class="hero-slide-bg" style="background: linear-gradient(135deg, #031e1f 0%, #0a3536 50%, #042627 100%);"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <span class="hero-fade-up hero-delay-1 text-script text-3xl sm:text-4xl text-primary block mb-5">Doğal Lezzetler</span>
-            <h1 class="hero-fade-up hero-delay-2 font-headline text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-light leading-[1] tracking-[0.15em] text-on-surface uppercase mb-10">
-                Katkısız, Doğal <br/> <span class="text-primary">Gerçek Lezzet</span>
-            </h1>
-            <div class="hero-fade-up hero-delay-3 flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
-                <a class="btn-primary text-sm uppercase tracking-[0.15em]" href="#reservation">Hemen Sipariş Ver</a>
-            </div>
-        </div>
-    </div>
+<main id="ana-icerik">
+<!-- Hero Slider -->
+<header class="relative min-h-screen overflow-hidden" id="hero">
+<!-- Slides -->
+<div class="hero-slide active" id="slide-0">
+<div class="slide-bg absolute inset-0 bg-gradient-to-b from-dark/50 via-dark to-dark/80">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] border border-white/5 rounded-full"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] border border-white/5 rounded-full"></div>
+</div>
+<div class="absolute inset-0 bg-black/30"></div>
+<div class="relative z-10 flex items-center justify-center min-h-screen text-center px-4">
+<div class="max-w-3xl mx-auto">
+<p class="text-accent font-label uppercase tracking-[0.3em] sm:tracking-[0.4em] text-xs sm:text-sm mb-6 font-medium">Türk Mutfağının En İyileri</p>
+<h1 class="font-serif text-4xl sm:text-5xl md:text-7xl leading-[0.95] mb-8">
+                    <span class="text-white">Damaklarda İz Bırakan</span><br/>
+<em class="text-accent">Lezzet Durağı</em>
+</h1>
+<p class="text-white/40 max-w-md mx-auto mb-10 sm:mb-12 text-sm leading-relaxed tracking-wide">
+                    Site 2 Lokantası'nda Türk mutfağının eşsiz lezzetlerini keşfedin. Misafirperver ortamımızda unutulmaz anlar yaşayın.
+                </p>
+<div class="flex flex-wrap justify-center gap-4 sm:gap-6">
+<a class="bg-accent text-on-primary-fixed px-8 sm:px-10 py-3 sm:py-4 font-medium text-xs uppercase tracking-[0.2em] hover:bg-accent-dim transition-all" href="#menu">Menuyu Goruntule</a>
+<a class="border border-white/20 text-white/70 px-8 sm:px-10 py-3 sm:py-4 font-medium text-xs uppercase tracking-[0.2em] hover:border-accent hover:text-accent transition-all" href="#reservation">Rezervasyon</a>
+</div>
+</div>
+</div>
+</div>
 
-    <!-- Slider Arrows -->
-    <div class="absolute top-1/2 -translate-y-1/2 left-0 right-0 z-20 hidden md:flex justify-between px-4 sm:px-8 pointer-events-none">
-        <button class="slider-arrow pointer-events-auto" id="prevSlide"><span class="material-symbols-outlined">chevron_left</span></button>
-        <button class="slider-arrow pointer-events-auto" id="nextSlide"><span class="material-symbols-outlined">chevron_right</span></button>
-    </div>
-    <!-- Hero Arrow Left/Right -->
-    <button class="hero-arrow-left" onclick="changeSlide(-1)"><span class="material-symbols-outlined">chevron_left</span></button>
-    <button class="hero-arrow-right" onclick="changeSlide(1)"><span class="material-symbols-outlined">chevron_right</span></button>
+<div class="hero-slide" id="slide-1">
+<div class="slide-bg absolute inset-0 bg-gradient-to-br from-dark via-primary to-dark">
+<div class="absolute top-1/2 left-1/3 -translate-x-1/2 -translate-y-1/2 opacity-5 select-none pointer-events-none">
+<span class="material-symbols-outlined text-[35rem]" data-icon="restaurant_menu">restaurant_menu</span>
+</div>
+</div>
+<div class="absolute inset-0 bg-black/30"></div>
+<div class="relative z-10 flex items-center justify-center min-h-screen text-center px-4">
+<div class="max-w-3xl mx-auto">
+<p class="text-accent font-label uppercase tracking-[0.3em] sm:tracking-[0.4em] text-xs sm:text-sm mb-6 font-medium">Restoran</p>
+<h1 class="font-serif text-4xl sm:text-5xl md:text-7xl leading-[0.95] mb-8">
+                    <span class="text-white">Kalite ve</span><br/>
+<em class="text-accent">Güven</em>
+</h1>
+<p class="text-white/40 max-w-md mx-auto mb-10 sm:mb-12 text-sm leading-relaxed tracking-wide">
+                    2005 yılında kurulan Site 2 Lokantası, Türk mutfağının zenginliğini Ankaralılarla buluşturma hayaliyle yola çıktı. Yıllar içinde kaliteden ödün vermeden, misafirperverliğini ve eşsiz lezzetlerini koruyarak şehrin gözde mekanlarından biri haline geldi.
+                </p>
+<div class="flex flex-wrap justify-center gap-4 sm:gap-6">
+<a class="bg-accent text-on-primary-fixed px-8 sm:px-10 py-3 sm:py-4 font-medium text-xs uppercase tracking-[0.2em] hover:bg-accent-dim transition-all" href="#reservation">Rezervasyon Yapin</a>
+</div>
+</div>
+</div>
+</div>
 
-    <!-- Slider Bullets -->
-    <div class="absolute bottom-24 left-1/2 -translate-x-1/2 z-20 flex gap-4">
-        <div class="slider-bullet active" data-bullet="0"></div>
-        <div class="slider-bullet" data-bullet="1"></div>
-        <div class="slider-bullet" data-bullet="2"></div>
-    </div>
-    <!-- Hero Bullets -->
-    <div class="absolute bottom-20 left-1/2 -translate-x-1/2 z-20 flex gap-4">
-        <div class="hero-bullet active" data-slide="0"></div>
-        <div class="hero-bullet" data-slide="1"></div>
-        <div class="hero-bullet" data-slide="2"></div>
-    </div>
+<div class="hero-slide" id="slide-2">
+<div class="slide-bg absolute inset-0 bg-gradient-to-br from-primary-light via-dark to-primary">
+<div class="absolute top-1/2 right-1/3 -translate-y-1/2 opacity-5 select-none pointer-events-none">
+<span class="material-symbols-outlined text-[35rem]" data-icon="dinner_dining">dinner_dining</span>
+</div>
+</div>
+<div class="absolute inset-0 bg-black/30"></div>
+<div class="relative z-10 flex items-center justify-center min-h-screen text-center px-4">
+<div class="max-w-3xl mx-auto">
+<p class="text-accent font-label uppercase tracking-[0.3em] sm:tracking-[0.4em] text-xs sm:text-sm mb-6 font-medium">Restoran</p>
+<h1 class="font-serif text-4xl sm:text-5xl md:text-7xl leading-[0.95] mb-8">
+                    <span class="text-white">Profesyonel</span><br/>
+<em class="text-accent">Hizmet</em>
+</h1>
+<p class="text-white/40 max-w-md mx-auto mb-10 sm:mb-12 text-sm leading-relaxed tracking-wide">
+                    Her gün taze ve yerel ürünlerle hazırlanan menümüz, usta şeflerimizin elinden çıkan özel tariflerle lezzetleniyor. Aile sıcaklığında bir ortamda, geleneksel tatları modern sunumlarla deneyimleyin.
+                </p>
+<div class="flex flex-wrap justify-center gap-4 sm:gap-6">
+<a class="bg-accent text-on-primary-fixed px-8 sm:px-10 py-3 sm:py-4 font-medium text-xs uppercase tracking-[0.2em] hover:bg-accent-dim transition-all" href="#menu">Menumuz</a>
+</div>
+</div>
+</div>
+</div>
 
-    <!-- Stats Bar (floating at bottom of hero) -->
-    <div class="absolute bottom-0 left-0 right-0 z-20">
-        <div class="max-w-5xl mx-auto px-4">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 border-t border-white/10 pt-8 pb-6">
-                <div class="flex flex-col items-center reveal stagger-1">
-                    <span class="text-3xl md:text-4xl font-headline font-light text-primary mb-1">8+</span>
-                    <span class="text-on-surface-variant text-[0.6rem] tracking-[0.2em] uppercase">Yıl Deneyim</span>
-                </div>
-                <div class="flex flex-col items-center reveal stagger-2">
-                    <span class="text-3xl md:text-4xl font-headline font-light text-primary mb-1">4.9</span>
-                    <span class="text-on-surface-variant text-[0.6rem] tracking-[0.2em] uppercase">Google Puanı</span>
-                </div>
-                <div class="flex flex-col items-center reveal stagger-3">
-                    <span class="text-3xl md:text-4xl font-headline font-light text-primary mb-1">100+</span>
-                    <span class="text-on-surface-variant text-[0.6rem] tracking-[0.2em] uppercase">Mutlu Misafir</span>
-                </div>
-                <div class="flex flex-col items-center reveal stagger-4">
-                    <span class="text-3xl md:text-4xl font-headline font-light text-primary mb-1">60+</span>
-                    <span class="text-on-surface-variant text-[0.6rem] tracking-[0.2em] uppercase">Çeşit Lezzet</span>
-                </div>
-            </div>
-        </div>
-    </div>
+<!-- Slider Arrows -->
+<button class="hero-arrow-left" aria-label="Onceki slayt">
+<span class="material-symbols-outlined text-2xl">chevron_left</span>
+</button>
+<button class="hero-arrow-right" aria-label="Sonraki slayt">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</button>
 
-    <!-- Scroll Indicator -->
-    <div class="absolute bottom-44 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2">
-        <div class="w-[1px] h-14 bg-gradient-to-b from-primary/60 to-transparent" style="animation: pulseGlow 2.5s ease infinite;"></div>
-    </div>
-</section>
+<!-- Bullets -->
+<div class="absolute bottom-28 sm:bottom-32 left-1/2 -translate-x-1/2 z-20 flex gap-4 items-center">
+<div class="hero-bullet active" data-slide="0"></div>
+<div class="hero-bullet" data-slide="1"></div>
+<div class="hero-bullet" data-slide="2"></div>
+</div>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- INTRO / STORY                                           -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<div id="ana-icerik"></div>
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface" id="about">
-    <div class="max-w-6xl mx-auto">
-        <div class="text-center mb-20">
-            <div class="reveal">
-                <span class="material-symbols-outlined text-5xl text-primary/30 mb-4 block" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
-            </div>
-            <span class="section-script block mb-3 reveal stagger-1">Hikayemiz</span>
-            <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-light uppercase tracking-wider mb-5 reveal stagger-2">Site 2 Lokantası: Lezzetin Adresi</h2>
-            <div class="section-divider mb-10 reveal stagger-3"></div>
-            <div class="max-w-2xl mx-auto space-y-5 text-on-surface-variant text-base leading-[1.8] font-light reveal stagger-4">
-                <p>2018 yılında kurulan Site 2 Lokantası, geleneksel Türk mutfağının köklü lezzetlerini modern bir yaklaşımla sunmak üzere yola çıktı. Amacımız, misafirlerimize sadece bir yemek değil, aynı zamanda samimi ve keyifli bir deneyim yaşatmaktır.</p>
-                <p>Her tabağımızda taze, yerel ve mevsimsel ürünleri kullanarak, özgün ve unutulmaz tatlar yaratmaya özen gösteriyoruz. Misafir memnuniyeti bizim için her zaman önceliktir.</p>
-            </div>
-        </div>
-        <div id="kvServices" class="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            <div class="bg-surface-container p-6 rounded-lg text-center hover:bg-surface-container-high transition-all duration-300 group">
+<!-- Stats Bar -->
+<div class="absolute bottom-0 left-0 right-0 z-20 border-t border-white/10">
+<div class="max-w-4xl mx-auto px-4 py-5 grid grid-cols-4 text-center">
+<div>
+<p class="font-serif text-2xl text-accent">21+</p>
+<p class="text-white/30 text-[10px] uppercase tracking-[0.2em] mt-1">Yil Deneyim</p>
+</div>
+<div>
+<p class="font-serif text-2xl text-accent">4.9</p>
+<p class="text-white/30 text-[10px] uppercase tracking-[0.2em] mt-1">Google Puan</p>
+</div>
+<div>
+<p class="font-serif text-2xl text-accent">100</p>
+<p class="text-white/30 text-[10px] uppercase tracking-[0.2em] mt-1">Degerlendirme</p>
+</div>
+<div>
+<p class="font-serif text-2xl text-accent">70++</p>
+<p class="text-white/30 text-[10px] uppercase tracking-[0.2em] mt-1">Menu Cesidi</p>
+</div>
+</div>
+</div>
+</header>
+
+<!-- Marquee Section -->
+<div class="py-4 bg-primary overflow-hidden border-y border-white/10">
+<div class="marquee-track">
+<span>Restoran</span><span class="text-white/40">◆</span>
+            <span>Restoran</span><span class="text-white/40">◆</span>
+            
+<!-- Duplicate for seamless loop -->
+<span>Restoran</span><span class="text-white/40">◆</span>
+            <span>Restoran</span><span class="text-white/40">◆</span>
+            
+</div>
+</div>
+
+<!-- About Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-surface" id="hakkimizda">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
+<div class="relative reveal-left">
+<div class="aspect-square bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-8xl text-primary/10" style="font-variation-settings:'FILL' 1">dinner_dining</span>
+</div>
+<div class="absolute -bottom-3 -right-3 w-full h-full border border-accent/30"></div>
+</div>
+<div class="reveal-right">
+<p class="text-accent uppercase tracking-[0.3em] text-xs mb-4 font-medium">Hakkimizda</p>
+<h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-on-surface mb-6">Site 2 Lokantası: Lezzetin Adresi</h2>
+<div class="w-8 h-px bg-accent mb-6"></div>
+<p class="text-on-surface-variant leading-relaxed mb-4 text-sm">2005 yılında kurulan Site 2 Lokantası, Türk mutfağının zenginliğini Ankaralılarla buluşturma hayaliyle yola çıktı. Yıllar içinde kaliteden ödün vermeden, misafirperverliğini ve eşsiz lezzetlerini koruyarak şehrin gözde mekanlarından biri haline geldi.</p>
+<p class="text-on-surface-variant leading-relaxed mb-8 text-sm">Her gün taze ve yerel ürünlerle hazırlanan menümüz, usta şeflerimizin elinden çıkan özel tariflerle lezzetleniyor. Aile sıcaklığında bir ortamda, geleneksel tatları modern sunumlarla deneyimleyin.</p>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container p-6 rounded-lg text-center hover:bg-surface-container-high transition-all duration-300 group">
 <span class="material-symbols-outlined text-3xl text-primary mb-3 block group-hover:scale-110 transition-transform">eco</span>
-<h4 class="text-sm font-bold uppercase tracking-wider text-on-surface mb-2">Taze ve Yerel</h4>
-<p class="text-on-surface-variant text-xs">Mevsimsel ürünlerle hazırlanan doğal lezzetler.</p>
+<h4 class="text-sm font-bold uppercase tracking-wider text-on-surface mb-2">Yerel Malzemeler</h4>
+<p class="text-on-surface-variant text-xs">Çiftlikten sofranıza en taze ürünler.</p>
 </div>
 <div class="bg-surface-container p-6 rounded-lg text-center hover:bg-surface-container-high transition-all duration-300 group">
 <span class="material-symbols-outlined text-3xl text-primary mb-3 block group-hover:scale-110 transition-transform">skillet</span>
-<h4 class="text-sm font-bold uppercase tracking-wider text-on-surface mb-2">Özgün Tarifler</h4>
-<p class="text-on-surface-variant text-xs">Şefimizin özel dokunuşlarıyla geleneksel tatlar.</p>
+<h4 class="text-sm font-bold uppercase tracking-wider text-on-surface mb-2">Usta Şefler</h4>
+<p class="text-on-surface-variant text-xs">Geleneksel tariflere modern dokunuşlar.</p>
 </div>
 <div class="bg-surface-container p-6 rounded-lg text-center hover:bg-surface-container-high transition-all duration-300 group">
 <span class="material-symbols-outlined text-3xl text-primary mb-3 block group-hover:scale-110 transition-transform">local_fire_department</span>
-<h4 class="text-sm font-bold uppercase tracking-wider text-on-surface mb-2">Sıcak Atmosfer</h4>
-<p class="text-on-surface-variant text-xs">Konforlu ve samimi bir yemek deneyimi.</p>
+<h4 class="text-sm font-bold uppercase tracking-wider text-on-surface mb-2">Odun Ateşi Lezzeti</h4>
+<p class="text-on-surface-variant text-xs">Kebaplarda otantik lezzet deneyimi.</p>
 </div>
 <div class="bg-surface-container p-6 rounded-lg text-center hover:bg-surface-container-high transition-all duration-300 group">
 <span class="material-symbols-outlined text-3xl text-primary mb-3 block group-hover:scale-110 transition-transform">delivery_dining</span>
-<h4 class="text-sm font-bold uppercase tracking-wider text-on-surface mb-2">Eve Teslimat</h4>
-<p class="text-on-surface-variant text-xs">Lezzeti kapınıza kadar getiriyoruz.</p>
+<h4 class="text-sm font-bold uppercase tracking-wider text-on-surface mb-2">Hızlı Servis</h4>
+<p class="text-on-surface-variant text-xs">Lezzet kapınızda, sıcak ve taze.</p>
 </div>
 
-        </div>
-    </div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- MARQUEE - Continuous Image Scroll                       -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="py-12 bg-surface-dim overflow-hidden">
-    <div class="marquee-track" id="marqueeTrack">
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-primary/10 to-surface-container-high flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">restaurant</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-surface-container-high to-primary/8 flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">skillet</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-primary/8 to-surface-container flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">local_fire_department</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-surface-container to-primary/10 flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">bakery_dining</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-primary/5 to-surface-container-high flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">dinner_dining</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-surface-container-high to-primary/5 flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">egg_alt</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-primary/10 to-surface-container flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">outdoor_grill</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-surface-container to-primary/8 flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">lunch_dining</span></div></div>
-        <!-- Duplicated for seamless loop -->
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-primary/10 to-surface-container-high flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">restaurant</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-surface-container-high to-primary/8 flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">skillet</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-primary/8 to-surface-container flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">local_fire_department</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-surface-container to-primary/10 flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">bakery_dining</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-primary/5 to-surface-container-high flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">dinner_dining</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-surface-container-high to-primary/5 flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">egg_alt</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-primary/10 to-surface-container flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">outdoor_grill</span></div></div>
-        <div class="marquee-item"><div class="gallery-placeholder w-full h-full bg-gradient-to-br from-surface-container to-primary/8 flex items-center justify-center text-on-surface-variant/40"><span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">lunch_dining</span></div></div>
-    </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- MENU SECTION                                            -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface-container-low reveal" id="menu">
-    <div class="max-w-6xl mx-auto">
-        <div class="text-center mb-16">
-            <span class="section-script block mb-2">Lezzetlerimiz</span>
-            <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-light uppercase tracking-wider mb-5">Menümüz</h2>
-            <div class="section-divider mb-8"></div>
-            <p class="text-on-surface-variant max-w-lg mx-auto font-light">Şefimizin özenle hazırladığı, unutulmaz tatlarla dolu menümüzü keşfedin.</p>
-        </div>
-
-        <!-- Category Tabs -->
-        <div class="relative mb-12">
-            <div id="menuTabs" class="flex overflow-x-auto gap-1 pb-3 justify-start lg:justify-center border-b border-white/5 scrollbar-hide" style="-ms-overflow-style:none;scrollbar-width:none;">
-                <button class="menu-tab active" data-category="cat-0">Başlangıçlar & Mezeler</button>
+<!-- Menu Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-white" id="menu">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-12">
+<div class="text-center mb-12 sm:mb-16 reveal">
+<p class="text-accent uppercase tracking-[0.3em] text-xs mb-3 font-medium">Seceneklerimiz</p>
+<h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-on-surface mb-4">Menu</h2>
+<div class="w-8 h-px bg-accent mx-auto mb-5"></div>
+<p class="text-on-surface-variant max-w-md mx-auto text-sm">Şefimizin özenle hazırladığı geniş menümüzde her damak zevkine uygun bir lezzet var.</p>
+</div>
+<div class="flex overflow-x-auto gap-1 pb-3 justify-center border-b border-outline-variant mb-10" id="menuTabs">
+<button class="menu-tab active" data-category="cat-0">Başlangıçlar & Mezeler</button>
 <button class="menu-tab" data-category="cat-1">Kebaplar</button>
 <button class="menu-tab" data-category="cat-2">Izgaralar & Pilavlar</button>
 <button class="menu-tab" data-category="cat-3">Ana Yemekler</button>
 <button class="menu-tab" data-category="cat-4">İçecekler</button>
 <button class="menu-tab" data-category="cat-5">Tatlılar</button>
 
-            </div>
-        </div>
-
-        <!-- Menu Content (tab panels) -->
-        <div id="menuPanels">
-            <div class="menu-category active" data-panel="cat-0">
+</div>
+<div id="menuPanels">
+<div class="menu-category active" data-panel="cat-0">
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-3">
-<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
-<div class="flex-1">
-    <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Atom Ezme</h4>
-        <span class="badge-spicy text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">whatshot</span>Acılı</span>
-    </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Acı sevenler için özel, nar ekşisiyle dengelenmiş baharatlı ezme.</p>
-</div>
-<div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺140</span>
-</div>
-</div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
         <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Humus</h4>
         
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Tahin, limon ve sarımsak ile hazırlanan geleneksel lezzet.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Nohut, tahin ve limonun enfes buluşması, zeytinyağı ile servis edilir.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺120</span>
+    <span class="font-headline text-lg text-primary font-light">₺95</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">İçli Köfte</h4>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Haydari</h4>
         <span class="badge-popular text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>Popüler</span>
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Dışı çıtır, içi ceviz ve kıyma dolgulu enfes ev yapımı içli köfte.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Süzme yoğurt, sarımsak ve nane ile hazırlanan ferahlatıcı meze.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺180</span>
+    <span class="font-headline text-lg text-primary font-light">₺85</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Zeytinyağlı Yaprak Sarma</h4>
-        
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Atom (Acılı Ezme)</h4>
+        <span class="badge-spicy text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">whatshot</span>Acılı</span>
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Özenle sarılmış, pirinç ve baharatlarla zenginleştirilmiş taptaze yaprak sarması.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Domates, biber ve özel baharatlarla hazırlanan acı severlerin favorisi.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺150</span>
+    <span class="font-headline text-lg text-primary font-light">₺90</span>
+</div>
+</div>
+<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
+<div class="flex-1">
+    <div class="flex items-center gap-2 flex-wrap">
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Sigara Böreği</h4>
+        
+    </div>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Çıtır çıtır yufka içerisinde peynir dolgulu, altın rengi börekler.</p>
+</div>
+<div class="text-right shrink-0">
+    <span class="font-headline text-lg text-primary font-light">₺110</span>
 </div>
 </div>
 
@@ -581,12 +508,12 @@
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
         <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Adana Kebap</h4>
-        <span class="badge-chef text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>Şef Önerisi</span>
+        <span class="badge-spicy text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">whatshot</span>Acılı</span>
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Acılı dana ve kuzu kıyması karışımından oluşan klasik lezzetimiz.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Özel harmanlanmış kıymanın baharatlarla buluştuğu efsane lezzet.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺380</span>
+    <span class="font-headline text-lg text-primary font-light">₺280</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
@@ -595,46 +522,46 @@
         <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Urfa Kebap</h4>
         <span class="badge-popular text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>Popüler</span>
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Acısız, baharatların eşlik ettiği kuzu ve dana kıyması kebap.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Acısız kıyma kebap, yumuşacık dokusuyla damakları şenlendirir.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺380</span>
+    <span class="font-headline text-lg text-primary font-light">₺275</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
         <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Beyti Sarma</h4>
-        
+        <span class="badge-chef text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>Şef Önerisi</span>
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Lavaş ekmeğine sarılı ızgara kebap, domates sosu ve yoğurt ile servis edilir.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Lavaş içerisinde sarılı kıyma kebap, yoğurt ve özel sos ile.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺420</span>
+    <span class="font-headline text-lg text-primary font-light">₺320</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Patlıcanlı Kebap</h4>
-        <span class="badge-new text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs">fiber_new</span>Yeni</span>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Tavuk Şiş</h4>
+        
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Közlenmiş patlıcan yatağında servis edilen lezzetli kıyma kebap.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Marine edilmiş tavuk parçalarının közde pişirilmiş hali.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺400</span>
+    <span class="font-headline text-lg text-primary font-light">₺260</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Karışık Kebap Tabağı</h4>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Karışık Kebap</h4>
         
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Adana, Urfa, tavuk şiş ve pirzola çeşitlerinden oluşan zengin tabak.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Adana, Urfa, Tavuk Şiş ve kanat lezzetlerinin bir arada sunumu.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺550</span>
+    <span class="font-headline text-lg text-primary font-light">₺380</span>
 </div>
 </div>
 
@@ -645,49 +572,49 @@
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Dana Antrikot</h4>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Kuzu Şiş</h4>
+        
+    </div>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Özenle marine edilmiş kuzu etinin köz ateşinde pişirilmiş enfes lezzeti.</p>
+</div>
+<div class="text-right shrink-0">
+    <span class="font-headline text-lg text-primary font-light">₺310</span>
+</div>
+</div>
+<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
+<div class="flex-1">
+    <div class="flex items-center gap-2 flex-wrap">
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Kasap Köfte</h4>
         <span class="badge-chef text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>Şef Önerisi</span>
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Özel marine edilmiş, mükemmel pişirilmiş sulu dana antrikot.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Özel baharatlarla harmanlanmış dana köfteler, ızgarada mükemmel pişmiş.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺600</span>
+    <span class="font-headline text-lg text-primary font-light">₺250</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Tavuk Şiş</h4>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Tavuk Kanat</h4>
         
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Terbiyeli tavuk parçalarının ızgarada nar gibi kızarmış hali.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Baharatlı ve sulu tavuk kanatları, çıtır çıtır ızgara lezzeti.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺350</span>
+    <span class="font-headline text-lg text-primary font-light">₺240</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Kuzu Külbastı</h4>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">İç Pilavlı Kuzu Tandır</h4>
         
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Yumuşacık kuzu etinden hazırlanan, damakta iz bırakan ızgara lezzeti.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Fırında uzun süre pişirilmiş kuzu tandır, enfes iç pilav ile servis edilir.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺480</span>
-</div>
-</div>
-<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
-<div class="flex-1">
-    <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">İç Pilav</h4>
-        
-    </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Kuş üzümü, fıstık ve baharatlarla zenginleştirilmiş özel pirinç pilavı.</p>
-</div>
-<div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺150</span>
+    <span class="font-headline text-lg text-primary font-light">₺360</span>
 </div>
 </div>
 
@@ -699,48 +626,48 @@
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
         <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Hünkar Beğendi</h4>
-        <span class="badge-popular text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>Popüler</span>
-    </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Közlenmiş patlıcan beğendi yatağında, yumuşacık dana etiyle servis edilir.</p>
-</div>
-<div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺450</span>
-</div>
-</div>
-<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
-<div class="flex-1">
-    <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Fırında Kuzu Kol</h4>
-        <span class="badge-chef text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>Şef Önerisi</span>
-    </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Saatlerce fırında pişirilmiş, kemiğinden kolayca ayrılan kuzu kol.</p>
-</div>
-<div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺520</span>
-</div>
-</div>
-<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
-<div class="flex-1">
-    <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Mantı</h4>
-        <span class="badge-new text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs">fiber_new</span>Yeni</span>
-    </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Ev yapımı minik mantılar, sarımsaklı yoğurt ve özel sos ile.</p>
-</div>
-<div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺320</span>
-</div>
-</div>
-<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
-<div class="flex-1">
-    <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Güveçte Dana Kavurma</h4>
         
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Sebzelerle birlikte güveçte yavaş yavaş pişirilmiş dana kavurma.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Közlenmiş patlıcan beğendisi üzerinde dana etinin eşsiz uyumu.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺430</span>
+    <span class="font-headline text-lg text-primary font-light">₺300</span>
+</div>
+</div>
+<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
+<div class="flex-1">
+    <div class="flex items-center gap-2 flex-wrap">
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Fıstıklı Kebap</h4>
+        <span class="badge-new text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs">fiber_new</span>Yeni</span>
+    </div>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Antep fıstığı ve özel baharatlarla zenginleştirilmiş kıyma kebap.</p>
+</div>
+<div class="text-right shrink-0">
+    <span class="font-headline text-lg text-primary font-light">₺340</span>
+</div>
+</div>
+<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
+<div class="flex-1">
+    <div class="flex items-center gap-2 flex-wrap">
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">İslim Kebabı</h4>
+        
+    </div>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Közlenmiş patlıcan şeritlerine sarılı köfteler, domates sosuyla.</p>
+</div>
+<div class="text-right shrink-0">
+    <span class="font-headline text-lg text-primary font-light">₺290</span>
+</div>
+</div>
+<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
+<div class="flex-1">
+    <div class="flex items-center gap-2 flex-wrap">
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Sac Tava</h4>
+        
+    </div>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Dana veya kuzu etinin sebzelerle sacda pişirildiği yöresel lezzet.</p>
+</div>
+<div class="text-right shrink-0">
+    <span class="font-headline text-lg text-primary font-light">₺330</span>
 </div>
 </div>
 
@@ -751,10 +678,22 @@
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Ev Yapımı Ayran</h4>
-        <span class="badge-popular text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>Popüler</span>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Ayran</h4>
+        
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Yoğurt ve nane ile taptaze hazırlanan geleneksel içecek.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Geleneksel Türk içeceği, ferahlatıcı ve doğal lezzet.</p>
+</div>
+<div class="text-right shrink-0">
+    <span class="font-headline text-lg text-primary font-light">₺40</span>
+</div>
+</div>
+<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
+<div class="flex-1">
+    <div class="flex items-center gap-2 flex-wrap">
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Şalgam Suyu</h4>
+        
+    </div>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Acılı veya acısız seçenekleriyle, sağlıklı ve lezzetli şalgam suyu.</p>
 </div>
 <div class="text-right shrink-0">
     <span class="font-headline text-lg text-primary font-light">₺50</span>
@@ -763,37 +702,25 @@
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Şalgam Suyu</h4>
-        <span class="badge-spicy text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">whatshot</span>Acılı</span>
-    </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Adana'dan gelen acılı ve acısız seçenekleriyle ferahlatıcı şalgam.</p>
-</div>
-<div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺60</span>
-</div>
-</div>
-<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
-<div class="flex-1">
-    <div class="flex items-center gap-2 flex-wrap">
         <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Ev Yapımı Limonata</h4>
-        
+        <span class="badge-popular text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>Popüler</span>
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Taze sıkılmış limonlarla hazırlanan serinletici limonata.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Taze sıkılmış limonlarla hazırlanan serinletici ev yapımı limonata.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺70</span>
+    <span class="font-headline text-lg text-primary font-light">₺75</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Maden Suyu</h4>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Su</h4>
         
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Doğal mineralli zengin maden suyu.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Sofraların vazgeçilmezi, doğal kaynak suyu.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺40</span>
+    <span class="font-headline text-lg text-primary font-light">₺25</span>
 </div>
 </div>
 
@@ -804,82 +731,72 @@
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Katmer</h4>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Künefe</h4>
         <span class="badge-chef text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>Şef Önerisi</span>
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Antep fıstığı ve kaymakla dolu, incecik hamurdan hazırlanan özel tatlı.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Sıcak ve peynirli, şerbetle taçlandırılmış çıtır tel kadayıf tatlısı.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺220</span>
+    <span class="font-headline text-lg text-primary font-light">₺160</span>
 </div>
 </div>
 <div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
 <div class="flex-1">
     <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Fıstıklı Künefe</h4>
-        <span class="badge-popular text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-full inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>Popüler</span>
-    </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Sıcak şerbetli, taptaze peynir ve bol fıstıklı künefe.</p>
-</div>
-<div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺200</span>
-</div>
-</div>
-<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
-<div class="flex-1">
-    <div class="flex items-center gap-2 flex-wrap">
-        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Fırın Sütlaç</h4>
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Sütlaç</h4>
         
     </div>
-    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Üzeri kızarmış, geleneksel tarifle hazırlanan sütlaç.</p>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Fırında üzeri kızarmış geleneksel Türk sütlü tatlısı.</p>
 </div>
 <div class="text-right shrink-0">
-    <span class="font-headline text-lg text-primary font-light">₺150</span>
+    <span class="font-headline text-lg text-primary font-light">₺90</span>
 </div>
 </div>
-
-</div>
-</div>
-
-        </div>
-
-        <!-- QR Menu hint -->
-        <div class="text-center mt-16 pt-8 border-t border-white/5">
-            <p class="text-on-surface-variant/50 text-xs tracking-[0.15em] uppercase flex items-center justify-center gap-2">
-                <span class="material-symbols-outlined text-primary text-base">qr_code_2</span>
-                Masanızdaki QR kodu okutarak menümüze hızlıca ulaşabilirsiniz
-            </p>
-        </div>
+<div class="group flex justify-between items-start gap-4 p-5 hover:bg-surface-container-high/50 transition-all duration-300 border border-transparent hover:border-primary/10">
+<div class="flex-1">
+    <div class="flex items-center gap-2 flex-wrap">
+        <h4 class="font-headline text-lg text-on-surface font-light group-hover:text-primary transition-colors">Kabak Tatlısı</h4>
+        
     </div>
+    <p class="text-on-surface-variant/70 text-sm mt-1 leading-relaxed font-light">Cevizli ve tahinli, enfes bir kabak tatlısı deneyimi.</p>
+</div>
+<div class="text-right shrink-0">
+    <span class="font-headline text-lg text-primary font-light">₺110</span>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- DAILY SPECIALS                                          -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface reveal" id="specials">
-    <div class="max-w-5xl mx-auto">
-        <div class="text-center mb-16">
-            <span class="section-script block mb-2">Özel Seçimler</span>
-            <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-light uppercase tracking-wider mb-5">Günün Menüsü</h2>
-            <div class="section-divider"></div>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="set-menu-card p-8 transition-all duration-500">
+<!-- Daily Specials Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-surface" id="specials">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12">
+<div class="text-center mb-12 sm:mb-16 reveal">
+<p class="text-accent uppercase tracking-[0.3em] text-xs mb-3 font-medium">Ozel Menuler</p>
+<h2 class="font-serif text-3xl sm:text-4xl text-on-surface mb-4">Gunun Menuleri</h2>
+<div class="w-8 h-px bg-accent mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal">
+<div class="set-menu-card p-8 transition-all duration-500">
 <div class="flex items-center gap-3 mb-4">
     <span class="material-symbols-outlined text-3xl text-primary">brunch_dining</span>
     <h3 class="font-headline text-2xl text-on-surface font-light">Öğle Menüsü</h3>
 </div>
-<p class="text-on-surface-variant text-sm mb-6 font-light">Her gün 11:30-15:00 arası geçerlidir</p>
+<p class="text-on-surface-variant text-sm mb-6 font-light">Her gün 11:00-15:00 arası geçerlidir</p>
 <ul class="space-y-3 mb-6">
 <li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Günün Çorbası</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Ana Yemek (3 seçenekten biri)</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Pirinç Pilavı veya Bulgur Pilavı</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Ayran veya Meşrubat</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Ana Yemek (3 seçenek)</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Pilav veya Bulgur</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Salata & Ayran</li>
 
 </ul>
 <div class="flex items-end justify-between border-t border-primary/10 pt-4">
     <span class="text-on-surface-variant text-[0.65rem] uppercase tracking-[0.2em]">Hafta İçi</span>
-    <span class="font-headline text-2xl text-primary font-light">₺320</span>
+    <span class="font-headline text-2xl text-primary font-light">₺220</span>
 </div>
 </div>
 <div class="set-menu-card p-8 transition-all duration-500">
@@ -889,17 +806,15 @@
 </div>
 <p class="text-on-surface-variant text-sm mb-6 font-light">4 kişilik özel set menü</p>
 <ul class="space-y-3 mb-6">
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>4 Çeşit Meze Tabağı</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Karışık Kebap Tabağı (2 Kişilik)</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Tavuk Şiş (2 Porsiyon)</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Salata</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Tatlı (Sütlaç)</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Soft İçecekler</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Karışık Meze Tabağı</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Karışık Kebap Tabağı (4 kişi)</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Mevsim Salata & Gavurdağı Salata</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>2 Adet Tatlı & Çay</li>
 
 </ul>
 <div class="flex items-end justify-between border-t border-primary/10 pt-4">
     <span class="text-on-surface-variant text-[0.65rem] uppercase tracking-[0.2em]">4 Kişilik</span>
-    <span class="font-headline text-2xl text-primary font-light">₺1400</span>
+    <span class="font-headline text-2xl text-primary font-light">₺1200</span>
 </div>
 </div>
 <div class="set-menu-card p-8 transition-all duration-500">
@@ -909,290 +824,253 @@
 </div>
 <p class="text-on-surface-variant text-sm mb-6 font-light">Şef özel seçkisi tadım menüsü</p>
 <ul class="space-y-3 mb-6">
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Şefin Amuse-Bouche'u</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Özel Başlangıç</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>İmza Ana Yemek</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Seçkin Tatlı</li>
-<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Türk Kahvesi veya Çay</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Şefin Amuse-Bouche</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>3 Çeşit Soğuk Meze</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Ara Sıcak</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Ana Yemek (2 seçenekli)</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Özel Tatlı</li>
+<li class="flex items-center gap-2 text-on-surface-variant font-light"><span class="material-symbols-outlined text-primary text-sm">check</span>Kahve veya Çay</li>
 
 </ul>
 <div class="flex items-end justify-between border-t border-primary/10 pt-4">
     <span class="text-on-surface-variant text-[0.65rem] uppercase tracking-[0.2em]">Şef Özel</span>
-    <span class="font-headline text-2xl text-primary font-light">₺850</span>
+    <span class="font-headline text-2xl text-primary font-light">₺450</span>
 </div>
 </div>
 
-        </div>
-    </div>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- PARALLAX DIVIDER                                        -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="parallax-section">
-    <div class="parallax-bg bg-gradient-to-br from-[#031c1d] via-[#0a3233] to-[#042627]"></div>
-    <div class="absolute inset-0 bg-black/40"></div>
-    <div class="relative z-10 text-center px-4 py-24 max-w-3xl mx-auto reveal">
-        <span class="section-script block mb-4 text-3xl">Ateşten Sofraya</span>
-        <h2 class="font-headline text-3xl sm:text-5xl md:text-6xl font-light uppercase tracking-[0.2em] text-on-surface mb-6">Geleneksel Ustalık</h2>
-        <div class="section-divider mb-8"></div>
-        <p class="text-on-surface-variant text-base leading-[1.9] font-light max-w-xl mx-auto">Her lokma, yılların birikimi ve geleneksel tariflerle hazırlanır. En kaliteli malzemelerle sofralarınıza benzersiz bir deneyim sunuyoruz.</p>
-    </div>
+<!-- Chef Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-white" id="chef">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
+<div class="relative reveal-left">
+<div class="aspect-[3/4] bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-8xl text-primary/10" style="font-variation-settings:'FILL' 1">person</span>
+</div>
+<div class="absolute -top-3 -left-3 w-full h-full border border-accent/30"></div>
+</div>
+<div class="reveal-right">
+<p class="text-accent uppercase tracking-[0.3em] text-xs mb-4 font-medium">Basasiniz</p>
+<h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-on-surface mb-2">Şef Ayşe Yılmaz</h2>
+<p class="text-on-surface-variant text-sm italic mb-6">Baş Şef & Mutfak Direktörü</p>
+<div class="w-8 h-px bg-accent mb-6"></div>
+<p class="text-on-surface-variant leading-relaxed mb-4 text-sm">Mutfak serüvenine genç yaşta başlayan Şef Ayşe Yılmaz, geleneksel Türk mutfağının inceliklerini usta şeflerden öğrenmiştir. Yurt içi ve yurt dışındaki çeşitli restoranlarda edindiği zengin deneyimlerle kendi özgün yorumunu geliştirmiştir.</p>
+<p class="text-on-surface-variant leading-relaxed mb-8 text-sm">Şef Ayşe, yemeklerinde mevsimsel ve yerel malzemeler kullanmaya özen gösterir. Her tabağında tazeliği, kaliteyi ve Anadolu'nun kadim lezzetlerini modern bir dokunuşla sunma felsefesini benimser.</p>
+<div class="flex items-center gap-4 mb-6 text-sm">
+<span class="material-symbols-outlined text-accent text-lg">workspace_premium</span>
+<span class="text-on-surface font-medium">25+ Yillik Deneyim</span>
+</div>
+<div class="bg-surface-container p-6 border-l-4 border-accent">
+<p class="text-xs text-accent uppercase tracking-[0.2em] mb-2 font-medium">Imza Tarif</p>
+<h4 class="font-serif text-lg text-on-surface mb-1">Fıstıklı Kebap</h4>
+<p class="text-on-surface-variant text-sm">Antep fıstığı ve özel baharatlarla harmanlanmış kıyma kebap, damaklarda unutulmaz bir iz bırakır. Şefimizin ustalıkla hazırladığı bu lezzet, Site 2 Lokantası'nın tescilli tatlarındandır.</p>
+</div>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- CHEF SECTION                                            -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface-container-low overflow-hidden" id="chef">
-    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
-        <div class="relative reveal-left">
-            <div class="absolute -top-16 -left-16 w-72 h-72 bg-primary/5 rounded-full blur-3xl"></div>
-            <div class="relative z-10 w-full h-[550px] bg-surface-container-high flex items-center justify-center text-on-surface-variant rounded-lg overflow-hidden">
-                <div class="text-center">
-                    <span class="material-symbols-outlined text-7xl text-primary/20 mb-4" style="font-variation-settings: 'FILL' 1;">person</span>
-                    <p class="text-lg font-light">Ahmet Yılmaz</p>
-                </div>
-            </div>
-            <div class="absolute -bottom-4 -right-4 bg-[#32373c] px-8 py-5 z-20 hidden md:block shadow-2xl rounded-sm">
-                <p class="font-headline text-2xl text-primary font-light">20+</p>
-                <p class="text-xs text-white/60 uppercase tracking-[0.2em]">Yıl Deneyim</p>
-            </div>
-        </div>
-        <div class="reveal-right">
-            <span class="section-script block mb-2">Mutfağımızın Kalbi</span>
-            <h2 class="font-headline text-3xl sm:text-4xl lg:text-5xl font-light uppercase tracking-wider mb-3">Ahmet Yılmaz</h2>
-            <p class="text-primary text-lg mb-10 font-light tracking-wide">Baş Şef & Kurucu</p>
-            <div class="space-y-6 text-on-surface-variant text-base leading-[1.8] mb-12 font-light">
-                <p>Mutfakta 20 yılı aşkın bir deneyime sahip Şef Ahmet Yılmaz, gastronomi eğitimini Fransa'da tamamladı. Türkiye'nin ve dünyanın dört bir yanında saygın restoranlarda görev alarak eşsiz lezzetlere imza attı.</p>
-                <p>Şefimiz, mevsimsel ve yerel ürünlerin gücüne inanarak, her yemeğinde tazeliği ve doğallığı ön planda tutar. Geleneksel tariflere modern dokunuşlar katarken, her tabakta bir hikaye anlatmayı hedefler.</p>
-            </div>
-            <div class="border-l-2 border-primary pl-6 py-2">
-                <p class="text-primary text-[0.65rem] uppercase tracking-[0.2em] mb-2 font-medium">İmza Yemeğimiz</p>
-                <p class="font-headline text-xl text-on-surface font-light">Nar Ekşili Kuzu İncik</p>
-                <p class="text-on-surface-variant text-sm mt-2 font-light">Uzun süre kısık ateşte pişen kuzu incik, nar ekşili özel sosu ve mevsim sebzeleriyle damaklarda unutulmaz bir tat bırakır.</p>
-            </div>
-        </div>
-    </div>
+<!-- CTA Banner -->
+<section class="py-16 sm:py-20 bg-dark relative overflow-hidden">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] border border-white/5 rounded-full"></div>
+<div class="container mx-auto px-4 sm:px-6 lg:px-12 text-center relative z-10 reveal">
+<h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-white mb-6">Hemen İletişime Geçin</h2>
+<p class="text-white/40 text-sm max-w-2xl mx-auto mb-10">Hemen iletişime geçin.</p>
+<a class="inline-block bg-accent text-on-primary-fixed px-10 py-4 font-medium text-xs uppercase tracking-[0.2em] hover:bg-accent-dim transition-all duration-300" href="#reservation">Rezervasyon Yap</a>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- GALLERY                                                 -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface reveal" id="gallery">
-    <div class="max-w-6xl mx-auto">
-        <div class="text-center mb-16">
-            <span class="section-script block mb-2">Görsel Şölen</span>
-            <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-light uppercase tracking-wider mb-5">Galeri</h2>
-            <div class="section-divider mb-10"></div>
-        </div>
-        <!-- Gallery Tabs -->
-        <div class="flex flex-wrap justify-center gap-3 mb-12">
-            <button class="gallery-tab active" data-gallery="all">Tümü</button>
-            <button class="gallery-tab" data-gallery="food">Yemekler</button>
-            <button class="gallery-tab" data-gallery="interior">Mekan</button>
-            <button class="gallery-tab" data-gallery="kitchen">Mutfak</button>
-        </div>
-        <!-- Gallery: All -->
-        <div id="galleryDesktopGrid" class="gallery-grid active grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" data-gallery-panel="all">
-            <div class="gallery-item h-64 bg-gradient-to-br from-primary/10 to-surface-container-high flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Yemek Fotoğrafı</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Özel Lezzetler</span></div></div>
-            <div class="gallery-item h-80 bg-gradient-to-br from-surface-container-high to-primary/5 flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Mekan Fotoğrafı</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Atmosfer</span></div></div>
-            <div class="gallery-item h-64 bg-gradient-to-br from-primary/8 to-surface-container-high flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Mutfak Fotoğrafı</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Açık Mutfak</span></div></div>
-            <div class="gallery-item h-72 bg-gradient-to-br from-surface-container-high to-primary/10 flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Yemek Sunumu</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Sunum Sanatı</span></div></div>
-            <div class="gallery-item h-64 bg-gradient-to-br from-primary/5 to-surface-container-high flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">İç Mekan</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Dekorasyon</span></div></div>
-            <div class="gallery-item h-80 bg-gradient-to-br from-surface-container-high to-primary/8 flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Şef Fotoğrafı</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Ekibimiz</span></div></div>
-        </div>
-        <!-- Gallery: Mobile Scroll -->
-        <div id="galleryMobileScroll" class="md:hidden flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 scrollbar-hide" style="-ms-overflow-style:none;scrollbar-width:none;"></div>
-        <!-- Gallery: Food -->
-        <div class="gallery-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" data-gallery-panel="food">
-            <div class="gallery-item h-72 bg-gradient-to-br from-primary/10 to-surface-container-high flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Kebap Çeşitleri</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Kebaplar</span></div></div>
-            <div class="gallery-item h-64 bg-gradient-to-br from-surface-container-high to-primary/8 flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Meze Tabağı</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Mezeler</span></div></div>
-            <div class="gallery-item h-80 bg-gradient-to-br from-primary/5 to-surface-container-high flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Tatlı Çeşitleri</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Tatlılar</span></div></div>
-        </div>
-        <!-- Gallery: Interior -->
-        <div class="gallery-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" data-gallery-panel="interior">
-            <div class="gallery-item h-80 bg-gradient-to-br from-surface-container-high to-primary/5 flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Ana Salon</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Ana Salon</span></div></div>
-            <div class="gallery-item h-64 bg-gradient-to-br from-primary/8 to-surface-container-high flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">VIP Bölüm</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">VIP</span></div></div>
-            <div class="gallery-item h-72 bg-gradient-to-br from-surface-container-high to-primary/10 flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Bahçe</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Bahçe</span></div></div>
-        </div>
-        <!-- Gallery: Kitchen -->
-        <div class="gallery-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" data-gallery-panel="kitchen">
-            <div class="gallery-item h-72 bg-gradient-to-br from-primary/8 to-surface-container-high flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Açık Mutfak</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Açık Mutfak</span></div></div>
-            <div class="gallery-item h-64 bg-gradient-to-br from-surface-container-high to-primary/5 flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Hazırlık</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Hazırlık Alanı</span></div></div>
-            <div class="gallery-item h-80 bg-gradient-to-br from-primary/10 to-surface-container-high flex items-center justify-center"><div class="gallery-placeholder text-on-surface-variant font-light">Pişirme</div><div class="gallery-overlay"><span class="text-white font-headline font-light text-lg">Ocak Başı</span></div></div>
-        </div>
-        <div class="text-center mt-10">
-            <a href="/galeri" class="inline-flex items-center gap-2 border border-current/30 hover:bg-current/10 px-8 py-3 rounded-full transition-all duration-300 text-lg">
-                Tümünü Gör
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
-            </a>
-        </div>
-    </div>
+<!-- Gallery Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-surface reveal" id="galeri">
+<div class="container mx-auto px-4 sm:px-6 lg:px-12">
+<div class="mb-10 sm:mb-16 text-center">
+<p class="text-accent uppercase tracking-[0.3em] text-xs mb-3 font-medium">Galeri</p>
+<h2 class="font-serif text-3xl sm:text-4xl text-on-surface mb-4">Mekanin Atmosferi</h2>
+<div class="w-8 h-px bg-accent mx-auto mb-6"></div>
+</div>
+<!-- Gallery Filter Tabs -->
+<div class="flex justify-center gap-2 mb-8" id="galleryTabs">
+<button class="gallery-tab active" data-filter="all">Tumu</button>
+<button class="gallery-tab" data-filter="food">Yemekler</button>
+<button class="gallery-tab" data-filter="venue">Mekan</button>
+<button class="gallery-tab" data-filter="kitchen">Mutfak</button>
+</div>
+<!-- Desktop Grid -->
+<div id="galleryDesktopGrid" class="hidden md:grid grid-cols-4 gap-4 sm:gap-6">
+<div class="col-span-2 row-span-2 aspect-square bg-gradient-to-br from-surface-container-high to-surface-container rounded-xl overflow-hidden group relative" data-category="food" data-alt="Signature dish close up">
+<div class="absolute inset-0 flex items-center justify-center opacity-10 group-hover:opacity-30 transition-opacity">
+<span class="material-symbols-outlined text-9xl" data-icon="restaurant">restaurant</span>
+</div>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<span class="text-accent font-serif text-2xl">Ozel Lezzetler</span>
+</div>
+</div>
+<div class="aspect-square bg-gradient-to-tr from-surface-container to-surface-container-high rounded-xl group relative overflow-hidden" data-category="venue" data-alt="Restaurant interior ambiance">
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-accent font-serif text-lg">Ic Mekan</span>
+</div>
+</div>
+<div class="aspect-square bg-gradient-to-bl from-surface-container-highest to-surface-container rounded-xl group relative overflow-hidden" data-category="kitchen" data-alt="Chef preparing dish in kitchen">
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-accent font-serif text-lg">Mutfak</span>
+</div>
+</div>
+<div class="col-span-2 aspect-[16/9] bg-gradient-to-r from-surface-container to-surface-container-high rounded-xl group relative overflow-hidden" data-category="venue" data-alt="Restaurant outdoor seating area">
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-accent font-serif text-xl">Dis Mekan</span>
+</div>
+</div>
+</div>
+<!-- Mobile Scroll -->
+<div id="galleryMobileScroll" class="flex md:hidden gap-4 overflow-x-auto snap-x snap-mandatory pb-4 -mx-4 px-4 mt-6"></div>
+<div class="text-center mt-10">
+<a href="/galeri" class="inline-flex items-center gap-2 text-on-surface hover:text-accent border border-outline hover:border-accent px-8 py-3 transition-all duration-300 text-xs uppercase tracking-[0.15em] font-medium">
+Tumunu Gor
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+</a>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- EVENTS & PRIVATE DINING                                 -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface-container-low overflow-hidden" id="events">
-    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-        <div class="reveal-left">
-            <span class="section-script block mb-2">Özel Anlarınız</span>
-            <h2 class="font-headline text-3xl sm:text-4xl lg:text-5xl font-light uppercase tracking-wider mb-6">Özel Günleriniz İçin Mükemmel Mekan</h2>
-            <p class="text-on-surface-variant text-base leading-[1.8] mb-10 font-light">Doğum günü kutlamalarından kurumsal yemeklere, nişan törenlerinden özel toplantılarınıza kadar her türlü etkinliğinizde yanınızdayız. Geniş ve şık mekanımız, özel menü seçeneklerimiz ve profesyonel ekibimizle unutulmaz anlar yaşatıyoruz.</p>
-            <ul class="space-y-4 mb-10">
-                <li class="flex items-center gap-3 text-on-surface-variant font-light">
-<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
-<span>Geniş ve şık mekan</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface-variant font-light">
-<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
-<span>Özel menü seçenekleri</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface-variant font-light">
-<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
-<span>Profesyonel organizasyon ekibi</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface-variant font-light">
-<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
-<span>Merkezi konum</span>
-</li>
-
-            </ul>
-            <a href="#reservation" class="btn-primary inline-flex items-center gap-3 text-sm uppercase tracking-[0.15em]">
-                <span class="material-symbols-outlined text-lg">event</span> Etkinlik Talebi
-            </a>
-        </div>
-        <div class="relative reveal-right">
-            <div class="h-[450px] bg-surface-container-high flex items-center justify-center text-on-surface-variant rounded-lg overflow-hidden">
-                <div class="text-center">
-                    <span class="material-symbols-outlined text-7xl text-primary/20 mb-4" style="font-variation-settings: 'FILL' 1;">celebration</span>
-                    <p class="text-lg font-light">Özel Etkinlik Alanı</p>
-                </div>
-            </div>
-            <div class="absolute -bottom-4 -left-4 bg-[#32373c] px-8 py-4 shadow-xl hidden md:block rounded-sm">
-                <p class="font-headline text-2xl text-primary font-light">100+</p>
-                <p class="text-white/60 text-xs uppercase tracking-[0.2em]">Kişi Kapasitesi</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- TESTIMONIALS                                            -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface reveal" id="testimonials">
-    <div class="max-w-6xl mx-auto">
-        <div class="text-center mb-20">
-            <span class="section-script block mb-2">Misafirlerimiz</span>
-            <h2 class="font-headline text-3xl sm:text-4xl lg:text-5xl font-light uppercase tracking-wider mb-5">Misafir Yorumları</h2>
-            <div class="section-divider"></div>
-        </div>
-        <div id="kvTestimonials" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 lg:gap-14">
-            <div class="bg-surface p-10 rounded-lg shadow-xl relative border-t-4 border-primary/20 hover:-translate-y-2 transition-transform duration-300">
+<!-- Testimonials Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-white reveal" id="yorumlar">
+<div class="container mx-auto px-4 sm:px-6 lg:px-12">
+<div class="text-center mb-12 sm:mb-16">
+<p class="text-accent uppercase tracking-[0.3em] text-xs mb-3 font-medium">Misafirlerimiz</p>
+<h2 class="font-serif text-3xl sm:text-4xl text-on-surface mb-4">Ne Diyorlar?</h2>
+<div class="w-8 h-px bg-accent mx-auto"></div>
+</div>
+<div id="kvTestimonials" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+<div class="bg-surface p-10 rounded-lg shadow-xl relative border-t-4 border-primary/20 hover:-translate-y-2 transition-transform duration-300">
 <div class="flex text-primary mb-6"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span></div>
-<p class="italic text-on-surface-variant mb-8 leading-relaxed">"Site 2 Lokantası'na her geldiğimizde aynı sıcaklıkla karşılanıyoruz. Yemeklerin lezzeti anlatılmaz, özellikle kebapları favorimiz! Kesinlikle tavsiye ederim."</p>
+<p class="italic text-on-surface-variant mb-8 leading-relaxed">"Site 2 Lokantası'nda yediğim Adana kebap tek kelimeyle muhteşemdi! Her lokmasında ayrı bir lezzet fırtınası yaşadım. Kesinlikle tekrar geleceğim."</p>
 <div class="font-bold text-on-surface">— Ayşe Demir</div>
 </div>
 <div class="bg-surface p-10 rounded-lg shadow-xl relative border-t-4 border-primary/20 hover:-translate-y-2 transition-transform duration-300 scale-105 z-10">
 <div class="flex text-primary mb-6"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span></div>
-<p class="italic text-on-surface-variant mb-8 leading-relaxed">"Bu kadar lezzetli ve çeşitli bir menüyü başka hiçbir yerde bulamadım. Şefin özel tarifleri gerçekten olağanüstü. Ankara'daki en iyi lokanta!"</p>
-<div class="font-bold text-on-surface">— Can Yılmaz</div>
+<p class="italic text-on-surface-variant mb-8 leading-relaxed">"Servis kalitesi, mekanın sıcak atmosferi ve tabii ki yemeklerin eşsiz tadı... Her şey dört dörtlüktü. Özel günler için favori mekanımız oldu."</p>
+<div class="font-bold text-on-surface">— Mehmet Can</div>
 </div>
 <div class="bg-surface p-10 rounded-lg shadow-xl relative border-t-4 border-primary/20 hover:-translate-y-2 transition-transform duration-300">
 <div class="flex text-primary mb-6"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span></div>
-<p class="italic text-on-surface-variant mb-8 leading-relaxed">"Özel bir davetimiz için tercih ettik ve hiç pişman olmadık. Servis kalitesi, ortamın nezihliği ve yemeklerin muhteşemliği misafirlerimizi büyüledi. Harika bir iş!"</p>
-<div class="font-bold text-on-surface">— Elif Kaya</div>
+<p class="italic text-on-surface-variant mb-8 leading-relaxed">"Şef Ayşe'nin imza tabağı Fıstıklı Kebap'ı denemelisiniz! Böylesine dengeli ve lezzetli bir kebap daha önce tatmadım. Ankaralılar için gerçek bir cevher."</p>
+<div class="font-bold text-on-surface">— Zeynep Kaya</div>
 </div>
 
-        </div>
-    </div>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- CTA BANNER                                              -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="py-20 px-4 sm:px-6 lg:px-8 bg-primary reveal">
-    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
-        <div class="text-center md:text-left">
-            <h2 class="font-headline text-3xl md:text-4xl text-[#042627] font-light tracking-[0.15em] uppercase mb-2">Sofranızda Yer Açın</h2>
-            <p class="text-[#042627]/70 text-sm uppercase tracking-[0.15em]">Rezervasyon yaparak masanızı ayırtın</p>
-        </div>
-        <a href="#reservation" class="btn-primary text-sm uppercase tracking-[0.15em]" style="background: #042627; color: #f5f0eb;">Hemen Rezervasyon Yap</a>
-    </div>
+<!-- Events Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-surface" id="events">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
+<div class="reveal-left">
+<p class="text-accent uppercase tracking-[0.3em] text-xs mb-4 font-medium">Ozel Gunler</p>
+<h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-on-surface mb-6">Özel Anlarınızı Taçlandırın</h2>
+<div class="w-8 h-px bg-accent mb-6"></div>
+<p class="text-on-surface-variant leading-relaxed mb-8 text-sm">Doğum günleri, nişan törenleri, iş yemekleri veya özel kutlamalarınız için Site 2 Lokantası, unutulmaz bir ambiyans sunuyor. Esnek menü seçenekleri ve profesyonel ekibimizle her detayı sizin için düşünüyoruz.</p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-3 text-on-surface-variant font-light">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>100+ kişi kapasitesi</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface-variant font-light">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Özel Menü Seçenekleri</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface-variant font-light">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Canlı Müzik İmkanı</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface-variant font-light">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Geniş Otopark</span>
+</li>
+
+</ul>
+<div class="inline-flex items-center gap-3 bg-surface-container px-5 py-3 border border-outline-variant">
+<span class="material-symbols-outlined text-accent text-lg">groups</span>
+<span class="text-on-surface text-sm font-medium">Kapasite: 120+ Kisi</span>
+</div>
+</div>
+<div class="relative reveal-right">
+<div class="aspect-[4/3] bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-8xl text-primary/10" style="font-variation-settings:'FILL' 1">celebration</span>
+</div>
+<div class="absolute -bottom-3 -left-3 w-full h-full border border-accent/30"></div>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- BLOG                                                    -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface reveal" id="blog">
-    <div class="max-w-6xl mx-auto">
-        <div class="text-center mb-20">
-            <span class="section-script block mb-2">Yazılarımız</span>
-            <h2 class="font-headline text-3xl sm:text-4xl lg:text-5xl font-light uppercase tracking-wider mb-5">Blog</h2>
-            <div class="section-divider"></div>
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8" id="blogGrid">
-            
-        </div>
-        <div class="text-center mt-10">
-            <a href="blog/index.html" class="inline-flex items-center gap-2 border border-current/30 hover:bg-current/10 px-8 py-3 rounded-full transition-all duration-300 text-lg">
-                Tüm Yazılar
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
-            </a>
-        </div>
-    </div>
+<!-- Blog Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-white reveal" id="blog">
+<div class="container mx-auto px-4 sm:px-6 lg:px-12">
+<div class="text-center mb-12 sm:mb-16">
+<p class="text-accent uppercase tracking-[0.3em] text-xs mb-3 font-medium">Yazilarimiz</p>
+<h2 class="font-serif text-3xl sm:text-4xl text-on-surface mb-4">Blog</h2>
+<div class="w-8 h-px bg-accent mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8" id="blogGrid">
+
+</div>
+<div class="text-center mt-10">
+<a href="blog/index.html" class="inline-flex items-center gap-2 text-on-surface hover:text-accent border border-outline hover:border-accent px-8 py-3 transition-all duration-300 text-xs uppercase tracking-[0.15em] font-medium">
+Tum Yazilar
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+</a>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- RESERVATION / CONTACT                                   -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="section-padding px-4 sm:px-6 lg:px-8 bg-surface-container-low" id="reservation">
-    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
-        <div class="reveal-left">
-            <span class="section-script block mb-2">Bize Katılın</span>
-            <h2 class="font-headline text-3xl sm:text-4xl lg:text-5xl font-light uppercase tracking-wider mb-12">Rezervasyon</h2>
-            <div class="space-y-8 mb-12">
-                <div class="flex items-start space-x-5 group">
-                    <div class="w-11 h-11 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                        <span class="material-symbols-outlined text-primary text-xl">call</span>
-                    </div>
-                    <div>
-                        <p class="text-on-surface text-sm font-medium uppercase tracking-wider mb-1">Telefon</p>
-                        <a href="tel:" data-kv-href="phone_raw" data-kv-href-prefix="tel:" class="text-on-surface-variant hover:text-primary transition-colors font-light" data-kv="phone">Bilgi için arayın</a>
-                    </div>
-                </div>
-                <div class="flex items-start space-x-5 group">
-                    <div class="w-11 h-11 rounded-full bg-[#25D366]/10 flex items-center justify-center group-hover:bg-[#25D366]/20 transition-colors">
-                        <span class="material-symbols-outlined text-[#25D366] text-xl">chat</span>
-                    </div>
-                    <div>
-                        <p class="text-on-surface text-sm font-medium uppercase tracking-wider mb-1">WhatsApp</p>
-                        <a href="https://wa.me/" data-kv-wa="whatsapp_number" class="text-on-surface-variant hover:text-[#25D366] transition-colors font-light" data-kv="phone">Bilgi için arayın</a>
-                    </div>
-                </div>
-                <div class="flex items-start space-x-5 group">
-                    <div class="w-11 h-11 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                        <span class="material-symbols-outlined text-primary text-xl">schedule</span>
-                    </div>
-                    <div>
-                        <p class="text-on-surface text-sm font-medium uppercase tracking-wider mb-1">Çalışma Saatleri</p>
-                        <p class="text-on-surface-variant font-light" data-kv="working_hours_short">Her gün 11:30 - 23:00</p>
-                    </div>
-                </div>
-                <div class="flex items-start space-x-5 group">
-                    <div class="w-11 h-11 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                        <span class="material-symbols-outlined text-primary text-xl">location_on</span>
-                    </div>
-                    <div>
-                        <p class="text-on-surface text-sm font-medium uppercase tracking-wider mb-1">Adres</p>
-                        <p class="text-on-surface-variant font-light">Ankara, Türkiye</p>
-                    </div>
-                </div>
-            </div>
-            <!-- Delivery Platforms -->
-            <div class="pt-8 border-t border-white/5">
-                <p class="text-on-surface-variant/50 text-[0.65rem] uppercase tracking-[0.2em] mb-5 font-medium">Online Sipariş</p>
-                <div class="flex flex-wrap gap-3">
+<!-- Contact / Reservation Section -->
+<section class="py-12 sm:py-16 lg:py-24 bg-surface reveal" id="reservation">
+<div class="container mx-auto px-4 sm:px-6 lg:px-12 flex flex-col lg:flex-row gap-10 sm:gap-16">
+<!-- Contact Info Column -->
+<div class="w-full lg:w-5/12">
+<h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-on-surface mb-8 sm:mb-10">Masanizi Ayirtin</h2>
+<div class="space-y-6 mb-10">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center text-accent shrink-0">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="text-on-surface-variant text-xs uppercase font-label tracking-widest">Telefon</p>
+<p class="text-on-surface text-sm font-bold" data-kv="phone">Bilgi için arayın</p>
+</div>
+</div>
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center text-accent shrink-0">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</div>
+<div>
+<p class="text-on-surface-variant text-xs uppercase font-label tracking-widest">WhatsApp</p>
+<p class="text-on-surface text-sm font-bold" data-kv="phone">Bilgi için arayın</p>
+</div>
+</div>
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center text-accent shrink-0">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+<div>
+<p class="text-on-surface-variant text-xs uppercase font-label tracking-widest">Calisma Saatleri</p>
+<p class="text-on-surface text-sm font-bold">Her gün 10:00 - 23:30</p>
+</div>
+</div>
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center text-accent shrink-0">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="text-on-surface-variant text-xs uppercase font-label tracking-widest">Adres</p>
+<p class="text-on-surface text-sm font-bold">Ankara, Türkiye</p>
+</div>
+</div>
+</div>
+<!-- Delivery Platforms -->
+<div class="mb-8">
+<p class="text-xs uppercase tracking-widest text-on-surface-variant mb-4 font-medium">Online Siparis</p>
+<div class="flex flex-wrap gap-3">
 <a href="#" class="platform-badge inline-flex items-center gap-2 bg-[#fa0050]/10 border border-[#fa0050]/20 text-[#fa0050] px-4 py-2 rounded-full text-sm font-medium hover:bg-[#fa0050]/20 transition-all">
     <span class="material-symbols-outlined text-base">delivery_dining</span> Yemeksepeti
 </a>
@@ -1203,115 +1081,167 @@
     <span class="material-symbols-outlined text-base">local_mall</span> Trendyol Yemek
 </a>
 </div>
-            </div>
+</div>
+<!-- Map -->
+<div class="rounded-xl overflow-hidden border border-outline-variant shadow-sm">
+<iframe src="https://www.google.com/maps/embed?pb=https://maps.google.com/maps?q=Ankara%2C%20T%C3%BCrkiye&output=embed&hl=tr" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full"></iframe>
+</div>
+<div class="mt-3 text-center">
+<a href="https://www.google.com/maps/search/?api=1&query=Ankara%2C%20T%C3%BCrkiye" target="_blank" rel="noopener noreferrer" class="text-xs text-accent hover:text-accent-dim transition-colors inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">open_in_new</span> Google Maps'te Ac
+</a>
+</div>
+</div>
+<!-- Form Column -->
+<div class="w-full lg:w-7/12">
+<div class="bg-white p-6 sm:p-10 md:p-12 border border-outline-variant shadow-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-accent/5"></div>
+<h3 class="font-serif text-xl text-on-surface mb-8 relative z-10">Rezervasyon Formu</h3>
+<form method="post" action="/api/messages.php" class="space-y-6 relative z-10" id="appointmentForm">
+<!-- Honeypot -->
+<div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true">
+<input type="text" name="website" tabindex="-1" autocomplete="off" value=""/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label for="formName" class="block text-accent text-[10px] uppercase font-label tracking-widest mb-2">Adiniz Soyadiniz</label>
+<input id="formName" name="name" maxlength="100" autocomplete="name" required class="w-full bg-transparent border-0 border-b border-outline text-on-surface focus:ring-0 focus:border-accent transition-all p-3 text-sm" placeholder="Ad Soyad" type="text"/>
+</div>
+<div>
+<label for="formPhone" class="block text-accent text-[10px] uppercase font-label tracking-widest mb-2">Telefon</label>
+<input id="formPhone" name="phone" maxlength="20" autocomplete="tel" required class="w-full bg-transparent border-0 border-b border-outline text-on-surface focus:ring-0 focus:border-accent transition-all p-3 text-sm" placeholder="05XX XXX XX XX" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label for="formGuests" class="block text-accent text-[10px] uppercase font-label tracking-widest mb-2">Kisi Sayisi</label>
+<select id="formGuests" name="guests" class="w-full bg-transparent border-0 border-b border-outline text-on-surface focus:ring-0 focus:border-accent transition-all p-3 text-sm appearance-none">
+<option value="">Seciniz</option>
+<option value="1">1 Kisi</option>
+<option value="2">2 Kisi</option>
+<option value="3">3 Kisi</option>
+<option value="4">4 Kisi</option>
+<option value="5">5 Kisi</option>
+<option value="6">6 Kisi</option>
+<option value="7-8">7-8 Kisi</option>
+<option value="9-10">9-10 Kisi</option>
+<option value="10+">10+ Kisi</option>
+</select>
+</div>
+<div>
+<label for="formDate" class="block text-accent text-[10px] uppercase font-label tracking-widest mb-2">Tarih</label>
+<input id="formDate" name="date" class="w-full bg-transparent border-0 border-b border-outline text-on-surface focus:ring-0 focus:border-accent transition-all p-3 text-sm" type="date"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label for="formTime" class="block text-accent text-[10px] uppercase font-label tracking-widest mb-2">Saat</label>
+<input id="formTime" name="time" class="w-full bg-transparent border-0 border-b border-outline text-on-surface focus:ring-0 focus:border-accent transition-all p-3 text-sm" type="time"/>
+</div>
+<div>
+<label for="formSeating" class="block text-accent text-[10px] uppercase font-label tracking-widest mb-2">Oturma Tercihi</label>
+<select id="formSeating" name="seating" class="w-full bg-transparent border-0 border-b border-outline text-on-surface focus:ring-0 focus:border-accent transition-all p-3 text-sm appearance-none">
+<option value="">Farketmez</option>
+<option value="ic-mekan">Ic Mekan</option>
+<option value="dis-mekan">Dis Mekan / Bahce</option>
+<option value="pencere-kenari">Pencere Kenari</option>
+<option value="ozel-bolum">Ozel Bolum</option>
+</select>
+</div>
+</div>
+<div>
+<label for="formNotes" class="block text-accent text-[10px] uppercase font-label tracking-widest mb-2">Notlariniz</label>
+<textarea id="formNotes" name="notes" maxlength="1000" class="w-full bg-transparent border-0 border-b border-outline text-on-surface focus:ring-0 focus:border-accent transition-all p-3 h-20 resize-none text-sm" placeholder="Ozel bir isteginiz var mi? (alerji, dogum gunu vb.)"></textarea>
+</div>
+<!-- Turnstile -->
+<div class="cf-turnstile" data-sitekey="" data-theme="light"></div>
+<button class="w-full bg-accent py-4 text-on-primary-fixed font-bold hover:bg-accent-dim transition-all uppercase tracking-widest text-xs" type="submit">Rezervasyon Talebi Gonder</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<?php include $rootPath . '/includes/footer.php'; ?>
+
+<section class="py-12 px-4 sm:px-6 lg:px-8 bg-surface-dim" aria-label="Hizmet bolgeleri" style="display:none" aria-hidden="true">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-8">
+            <h2 class="font-headline text-2xl sm:text-3xl text-on-background tracking-wide"> <span class="text-gradient-gold italic">Hizmet Bölgelerimiz</span></h2>
         </div>
-        <div class="bg-surface-container-high p-8 sm:p-12 border border-white/5 rounded-lg reveal-right">
-            <h3 class="font-headline text-2xl text-primary font-light mb-8 tracking-wider uppercase">Masa Ayırtın</h3>
-            <form method="post" action="/api/messages.php" class="space-y-6" id="appointmentForm">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <label for="formName" class="block text-[0.65rem] uppercase tracking-[0.2em] text-primary mb-3 font-medium">Ad Soyad</label>
-                        <input id="formName" name="name" maxlength="100" autocomplete="name" class="w-full bg-transparent border-b border-white/10 focus:border-primary focus:ring-0 transition-all text-on-surface py-3 px-0 placeholder:text-on-surface-variant/30 font-light" placeholder="İsminizi yazın" type="text"/>
-                    </div>
-                    <div>
-                        <label for="formPhone" class="block text-[0.65rem] uppercase tracking-[0.2em] text-primary mb-3 font-medium">Telefon</label>
-                        <input id="formPhone" name="phone" maxlength="20" autocomplete="tel" class="w-full bg-transparent border-b border-white/10 focus:border-primary focus:ring-0 transition-all text-on-surface py-3 px-0 placeholder:text-on-surface-variant/30 font-light" placeholder="05XX XXX XX XX" type="tel"/>
-                    </div>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-                    <div>
-                        <label for="formService" class="block text-[0.65rem] uppercase tracking-[0.2em] text-primary mb-3 font-medium">Kişi Sayısı</label>
-                        <select id="formService" name="service" class="w-full bg-transparent border-b border-white/10 focus:border-primary focus:ring-0 transition-all text-on-surface py-3 px-0 font-light">
-                            <option>2 Kişi</option>
-                            <option>4 Kişi</option>
-                            <option>6 Kişi</option>
-                            <option>8 Kişi</option>
-                            <option>10+ Kişi</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="formDate" class="block text-[0.65rem] uppercase tracking-[0.2em] text-primary mb-3 font-medium">Tarih</label>
-                        <input id="formDate" name="date" class="w-full bg-transparent border-b border-white/10 focus:border-primary focus:ring-0 transition-all text-on-surface py-3 px-0 font-light" type="date"/>
-                    </div>
-                    <div>
-                        <label for="formTime" class="block text-[0.65rem] uppercase tracking-[0.2em] text-primary mb-3 font-medium">Saat</label>
-                        <input id="formTime" name="time" class="w-full bg-transparent border-b border-white/10 focus:border-primary focus:ring-0 transition-all text-on-surface py-3 px-0 font-light" type="time"/>
-                    </div>
-                    <div>
-                        <label class="block text-[0.65rem] uppercase tracking-[0.2em] text-primary mb-3 font-medium">Özel Alan</label>
-                        <select class="w-full bg-transparent border-b border-white/10 focus:border-primary focus:ring-0 transition-all text-on-surface py-3 px-0 font-light">
-                            <option>Fark etmez</option>
-                            <option>İç Mekan</option>
-                            <option>Bahçe / Teras</option>
-                            <option>VIP Bölüm</option>
-                        </select>
-                    </div>
-                </div>
-                <div>
-                    <label for="formNotes" class="block text-[0.65rem] uppercase tracking-[0.2em] text-primary mb-3 font-medium">Özel İstek / Notlar</label>
-                    <textarea id="formNotes" name="notes" maxlength="1000" class="w-full bg-transparent border-b border-white/10 focus:border-primary focus:ring-0 transition-all text-on-surface py-3 px-0 placeholder:text-on-surface-variant/30 font-light" placeholder="Alerji, doğum günü, özel diyet vb." rows="3"></textarea>
-                </div>
-                <button class="btn-primary w-full text-sm uppercase tracking-[0.15em] mt-4" type="submit">Rezervasyon Talebi Gönder</button>
-            </form>
-        </div>
-    </div>
-    <!-- Map -->
-    <div class="max-w-6xl mx-auto mt-12">
-        <div class="overflow-hidden h-[280px] border border-white/5 relative rounded-lg">
-            <iframe class="w-full h-full grayscale contrast-110 brightness-75 hover:grayscale-0 transition-all duration-700" src="https://maps.google.com/maps?q=Ankara%2C%20T%C3%BCrkiye&output=embed&hl=tr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            <a href="https://www.google.com/maps/search/?api=1&query=Ankara%2C%20T%C3%BCrkiye" target="_blank" class="absolute bottom-3 right-3 btn-primary text-xs uppercase tracking-[0.15em] py-2 px-5 flex items-center gap-2">
-                <span class="material-symbols-outlined text-sm">open_in_new</span> Haritada Aç
-            </a>
+        <div class="flex flex-wrap justify-center gap-3">
+            <a href="/cankaya-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Çankaya Gurme Yemek Deneyimi</a>
+            <a href="/kizilay-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Kızılay Gurme Yemek Deneyimi</a>
+            <a href="/yenimahalle-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Yenimahalle Gurme Yemek Deneyimi</a>
+            <a href="/kecioren-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Keçiören Gurme Yemek Deneyimi</a>
+            <a href="/mamak-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Mamak Gurme Yemek Deneyimi</a>
+            <a href="/etimesgut-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Etimesgut Gurme Yemek Deneyimi</a>
+            <a href="/golbasi-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Gölbaşı Gurme Yemek Deneyimi</a>
+            <a href="/sincan-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Sincan Gurme Yemek Deneyimi</a>
+            <a href="/altindag-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Altındağ Gurme Yemek Deneyimi</a>
+            <a href="/batikent-gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Batıkent Gurme Yemek Deneyimi</a>
+            <a href="/gurme-yemek-deneyimi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Gurme Yemek Deneyimi</a>
+            <a href="/catering-hizmetleri" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Özel Davet ve Catering Hizmetleri</a>
+            <a href="/paket-servis" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Paket Servis ve Eve Teslimat</a>
+            <a href="/serpme-kahvalti-brunch" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Serpme Kahvaltı ve Brunch</a>
+            <a href="/ozel-kutlamalar-toplantilar" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Özel Kutlamalar ve Toplantılar</a>
+            <a href="/vegan-vejetaryen-secenekler" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Vegan ve Vejetaryen Seçenekler</a>
+            <a href="/gunluk-menu-ogle-yemegi" class="px-4 py-2 rounded-full border border-outline-variant/20 bg-surface text-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">Günlük Menü ve Öğle Yemeği Fırsatları</a>
         </div>
     </div>
 </section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- FOOTER                                                  -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<?php include $rootPath . '/includes/footer.php'; ?>
-
-
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- FLOATING ELEMENTS + TRACKING                            -->
-<!-- ═══════════════════════════════════════════════════════ -->
+<!-- Tracking Pixel -->
 <img src="/api/track.php?pixel&amp;page=/" alt="" width="1" height="1" style="position:absolute;left:-9999px" loading="eager"/>
 
+<!-- WhatsApp Popup -->
 <div id="waPopup" class="fixed inset-0 z-[200] hidden">
     <div class="absolute inset-0 bg-black/40 backdrop-blur-sm" onclick="document.getElementById('waPopup').classList.add('hidden')"></div>
     <div class="absolute bottom-24 right-6 md:right-8 w-72 bg-white rounded-2xl shadow-2xl overflow-hidden" style="animation: slideIn 0.3s ease">
         <div class="bg-gradient-to-r from-[#25D366] to-[#128C7E] px-4 py-3 flex items-center justify-between">
-            <span class="text-white font-bold text-sm">WhatsApp ile Yazın</span>
+            <span class="text-white font-bold text-sm">WhatsApp ile Yazin</span>
             <button onclick="document.getElementById('waPopup').classList.add('hidden')" class="text-white/80 hover:text-white"><svg style="width:1em;height:1em" viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
         </div>
         <div id="waPopupList" class="p-3 space-y-2 max-h-60 overflow-y-auto"></div>
     </div>
 </div>
 
-<a href="tel:" data-kv-href="phone_raw" data-kv-href-prefix="tel:" class="fixed bottom-20 right-6 md:bottom-22 md:right-8 bg-gradient-to-br from-[#B71C1C] to-[#D32F2F] text-white w-12 h-12 rounded-full shadow-lg hover:scale-110 transition-all duration-500 z-[100] flex items-center justify-center cursor-pointer group" id="callButton">
-    <svg style="width:1.5rem;height:1.5rem" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-    <div class="absolute right-14 bg-[#B71C1C] text-white px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap font-bold text-sm">Hemen Ara</div>
+<!-- Instagram Button -->
+<a href="#" data-kv-href="instagram" target="_blank" rel="noopener noreferrer" class="fixed bottom-[8.5rem] right-6 md:bottom-[9.5rem] md:right-8 bg-gradient-to-br from-[#833AB4] via-[#FD1D1D] to-[#F77737] text-white w-12 h-12 rounded-full shadow-lg hover:scale-110 transition-all duration-500 z-[100] flex items-center justify-center cursor-pointer group" id="igButton" style="display:none">
+    <svg style="width:1.5rem;height:1.5rem" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+    <div class="absolute right-14 bg-[#833AB4] text-white px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap font-bold text-sm">Instagram</div>
 </a>
 
+<!-- Call Button -->
+<a href="tel:" data-kv-href="phone_raw" data-kv-href-prefix="tel:" class="fixed bottom-20 right-6 md:bottom-22 md:right-8 bg-primary text-white w-12 h-12 rounded-full shadow-lg hover:scale-110 transition-all duration-500 z-[100] flex items-center justify-center cursor-pointer group" id="callButton">
+    <svg style="width:1.5rem;height:1.5rem" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <div class="absolute right-14 bg-primary text-white px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap font-bold text-sm">Hemen Ara</div>
+</a>
+
+<!-- WhatsApp Button -->
 <a href="#" target="_blank" class="fixed bottom-6 right-6 md:bottom-8 md:right-8 bg-gradient-to-br from-[#25D366] to-[#128C7E] text-white w-12 h-12 rounded-full shadow-[0_0_24px_rgba(37,211,102,0.4)] hover:scale-110 transition-all duration-500 z-[100] flex items-center justify-center cursor-pointer group wa-bounce" id="waButton" data-kv-wa="whatsapp_number" onclick="toggleWaPopup(); return false;">
     <svg style="width:1.5rem;height:1.5rem" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.654-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     <div class="absolute right-14 bg-[#128C7E] text-white px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap font-bold text-sm">WhatsApp</div>
 </a>
 
-<button id="scrollTopBtn" class="fixed bottom-6 left-6 md:bottom-8 md:left-8 bg-[#B71C1C] text-white w-12 h-12 rounded-full shadow-lg hover:scale-105 transition-all duration-500 z-[100] flex items-center justify-center" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Yukarı çık">
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" class="fixed bottom-6 left-6 md:bottom-8 md:left-8 bg-primary text-white w-12 h-12 rounded-full shadow-lg hover:scale-105 transition-all duration-500 z-[100] flex items-center justify-center" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Yukari cik">
     <svg style="width:1.5rem;height:1.5rem" viewBox="0 0 24 24" fill="currentColor"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8z"/></svg>
 </button>
 
-<!-- Çerez Banner (KVKK/GDPR) -->
-<!-- Çerez Banner -->
+<!-- Sticky Reservation Button (Mobile) -->
+<a href="#reservation" class="fixed bottom-0 left-0 right-0 bg-accent text-on-primary-fixed text-center py-3 font-bold text-sm uppercase tracking-widest z-[90] lg:hidden shadow-[0_-4px_20px_rgba(0,0,0,0.1)]">
+    Rezervasyon Yap
+</a>
+
+<!-- Cerez Banner (KVKK/GDPR) -->
 <div id="cookieBanner" style="position:fixed;bottom:0;left:0;right:0;z-index:2147483647;transform:translateY(100%);transition:transform .5s ease;pointer-events:none;">
     <div style="max-width:56rem;margin:0 auto;padding:1rem;pointer-events:auto;">
         <div style="background:#fff;border-radius:1rem;box-shadow:0 25px 50px -12px rgba(0,0,0,.25);border:1px solid #e5e7eb;padding:1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem;">
             <div style="flex:1;min-width:200px;font-size:.875rem;color:#374151;line-height:1.6;">
-                Bu web sitesi deneyiminizi iyileştirmek için çerezler kullanmaktadır.
-                <a href="/gizlilik-politikasi" style="text-decoration:underline;color:var(--lf-primary);">Gizlilik Politikası</a> ve
-                <a href="/kvkk" style="text-decoration:underline;color:var(--lf-primary);">KVKK Aydınlatma Metni</a>\'ni inceleyebilirsiniz.
+                Bu web sitesi deneyiminizi iyilestirmek icin cerezler kullanmaktadir.
+                <a href="/gizlilik-politikasi" style="text-decoration:underline;color:var(--lf-primary);">Gizlilik Politikasi</a> ve
+                <a href="/kvkk" style="text-decoration:underline;color:var(--lf-primary);">KVKK Aydinlatma Metni</a>'ni inceleyebilirsiniz.
             </div>
             <div style="display:flex;gap:.5rem;flex-shrink:0;">
                 <button id="cookieReject" style="padding:.5rem 1rem;font-size:.875rem;font-weight:500;color:#4b5563;border:1px solid #d1d5db;border-radius:.5rem;background:#fff;cursor:pointer;">Reddet</button>
@@ -1321,6 +1251,47 @@
     </div>
 </div>
 
+<!-- Inline JS: Menu Tab Switching -->
+<script>
+(function(){
+    var tabs = document.querySelectorAll('#menuTabs .menu-tab');
+    var panels = document.querySelectorAll('#menuPanels .menu-category');
+    tabs.forEach(function(tab){
+        tab.addEventListener('click', function(){
+            tabs.forEach(function(t){ t.classList.remove('active'); });
+            panels.forEach(function(p){ p.classList.remove('active'); });
+            tab.classList.add('active');
+            var cat = tab.getAttribute('data-category');
+            var target = document.querySelector('.menu-category[data-panel="' + cat + '"]');
+            if(target) target.classList.add('active');
+        });
+    });
+})();
+</script>
+
+<!-- Inline JS: Gallery Tab Switching -->
+<script>
+(function(){
+    var tabs = document.querySelectorAll('#galleryTabs .gallery-tab');
+    var items = document.querySelectorAll('#galleryDesktopGrid > div[data-category]');
+    tabs.forEach(function(tab){
+        tab.addEventListener('click', function(){
+            tabs.forEach(function(t){ t.classList.remove('active'); });
+            tab.classList.add('active');
+            var filter = tab.getAttribute('data-filter');
+            items.forEach(function(item){
+                if(filter === 'all' || item.getAttribute('data-category') === filter){
+                    item.style.display = '';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+})();
+</script>
+
+<!-- Turnstile -->
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script src="js/main.js" defer></script>
-</body>
-</html>
+</body></html>
