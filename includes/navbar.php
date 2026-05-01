@@ -44,7 +44,7 @@ $lp = $isHome ? '#' : '/#';
 </a>
 <span class="hidden lg:flex items-center gap-1.5">
 <svg class="text-sm text-accent" style="width:1em;height:1em;vertical-align:middle;flex-shrink:0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
-<span data-kv="working_hours_short">Her gün 10:00 - 23:30</span>
+<span data-kv="working_hours_short">Haftanın her günü 11:30 - 23:00</span>
 </span>
 </div>
 <div class="flex items-center justify-center gap-3 text-white/60 sm:w-[160px]" id="kvTopBarSocial">

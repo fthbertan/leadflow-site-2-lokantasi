@@ -1,19 +1,19 @@
 {
   "testimonials": [
     {
-      "name": "Ayşe Demir",
-      "text": "Site 2 Lokantası'nda yediğim Adana kebap tek kelimeyle muhteşemdi! Her lokmasında ayrı bir lezzet fırtınası yaşadım. Kesinlikle tekrar geleceğim.",
-      "role": "Lezzet Avcısı"
+      "name": "Ayşe Yılmaz",
+      "text": "Site 2 Lokantası'na her geldiğimde kendimi evimde hissediyorum. Özellikle Testi Kebabı'nı denemelisiniz, gerçekten başka yerde bulamazsınız. Servis de her zaman güler yüzlü ve hızlı.",
+      "role": "Düzenli Müşteri"
     },
     {
-      "name": "Mehmet Can",
-      "text": "Servis kalitesi, mekanın sıcak atmosferi ve tabii ki yemeklerin eşsiz tadı... Her şey dört dörtlüktü. Özel günler için favori mekanımız oldu.",
-      "role": "Aile Yemeği"
+      "name": "Mehmet Demir",
+      "text": "Arkadaşlarımın tavsiyesiyle geldim ve iyi ki gelmişim! Yemekler harikaydı, ortam çok samimi. Özellikle başlangıç mezeleri ve Adana Kebap'ı favorim oldu. Tekrar geleceğiz!",
+      "role": "İlk Kez Deneyen"
     },
     {
-      "name": "Zeynep Kaya",
-      "text": "Şef Ayşe'nin imza tabağı Fıstıklı Kebap'ı denemelisiniz! Böylesine dengeli ve lezzetli bir kebap daha önce tatmadım. Ankaralılar için gerçek bir cevher.",
-      "role": "Gurme Blogger"
+      "name": "Zeynep Kara",
+      "text": "Nişan yemeğimiz için Site 2'yi tercih ettik ve hiç pişman olmadık. Her şey en ince ayrıntısına kadar düşünülmüştü, servis kalitesi ve yemekler kusursuzdu. Misafirlerimizden çok güzel geri dönüşler aldık.",
+      "role": "Nişan Kutlaması"
     }
   ]
 }

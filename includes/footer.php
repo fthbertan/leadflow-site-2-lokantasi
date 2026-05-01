@@ -11,7 +11,7 @@
 <span class="text-xl font-serif font-bold text-accent">Site 2 Lokantası</span>
 </div>
 <p class="font-sans text-white/40 max-w-md leading-relaxed text-sm">
-                    Site 2 Lokantası, 2005'ten beri Türk mutfağının seçkin lezzetlerini misafirlerine sunuyor. Geleneksel tatları modern dokunuşlarla yeniden keşfedin.
+                    Site 2 Lokantası, Ankara'da geleneksel Türk mutfağının en özel lezzetlerini, sıcak ve samimi atmosferde sunan köklü adresinizdir.
                 </p>
 <div id="kvSocialLinks" class="flex gap-4 mt-8">
 
@@ -39,7 +39,7 @@
 </div>
 <div>
 <h3 class="text-accent text-[10px] uppercase tracking-[0.2em] mb-6 font-medium">Calisma Saatleri</h3>
-<p class="text-white/40 text-sm leading-relaxed">Her gün 10:00 - 23:30</p>
+<p class="text-white/40 text-sm leading-relaxed">Haftanın her günü 11:30 - 23:00</p>
 </div>
 </div>
 <!-- Hizmet Bolgeleri — SEO Internal Links -->
